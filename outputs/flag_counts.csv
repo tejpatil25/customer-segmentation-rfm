@@ -1,0 +1,7 @@
+flag,rows_touched,net_TotalPrice
+Cancellation invoice (starts with C),19104,-1462050.61
+Negative Quantity,22496,-1462424.18
+Price zero or negative,6019,-158676.14
+Blank Description,4275,0.0
+Missing CustomerID,235151,2565542.41
+Non-product StockCode,5906,-70633.62

@@ -1,0 +1,14 @@
+step,rule,rows_touched,rows_after
+1,Load every row of the CSV,1067371,1067371
+1,"Rename Customer ID, parse InvoiceDate, ID float -> text",824364,1067371
+2,Trim + upper-case StockCode,3472,1067371
+2,Trim + collapse spaces + upper-case Description,253542,1067371
+3,Remove exact duplicate rows (keep first copy),34335,1033036
+4,Add TotalPrice = Quantity x Price (negatives kept),19108,1033036
+5,Flag: Cancellation invoice (starts with C),19104,1033036
+5,Flag: Negative Quantity,22496,1033036
+5,Flag: Price zero or negative,6019,1033036
+5,Flag: Blank Description,4275,1033036
+5,Flag: Missing CustomerID,235151,1033036
+5,Flag: Non-product StockCode,5906,1033036
+6,Reconciliation categories cover every raw row,1067371,1033036

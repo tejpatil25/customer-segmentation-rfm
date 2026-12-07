@@ -1,0 +1,9 @@
+category,rows,with_CustomerID,without_CustomerID,blank_description,net_TotalPrice,where_used
+1 Duplicate copy,34335,26479,7856,107,431716.87,Removed (the first copy is kept)
+2 Non-product StockCode,5906,3740,2166,39,-70633.62,"EDA: own bar, kept out of product ranking; RFM: in Monetary"
+3 Cancellation line (C invoice),17913,17585,328,0,-716410.97,EDA: returns; RFM: reduces Monetary
+"4 Negative qty, not a cancellation",3390,0,3390,2631,0.0,EDA: stock write-offs (value 0); RFM: in Monetary
+5 Zero or negative price,2567,60,2507,1605,0.0,EDA: counted (value 0); RFM: in Monetary (adds 0)
+"6 Purchase line, no CustomerID",226760,0,226760,0,2575195.57,"EDA only (sales, countries, products, order values)"
+"7 Purchase line, with CustomerID",776500,776500,0,0,17067382.72,"EDA + RFM (Recency, Frequency, Monetary)"
+TOTAL,1067371,824364,243007,4382,18855533.7,rows = all raw rows; net value = kept rows (categories 2-7)

@@ -1,0 +1,1273 @@
+Recency,Frequency,Monetary,python_cluster,python_segment,app_cluster,app_segment,match
+1,1,-10954.0,0,Net Returners,0,Net Returners,True
+1,1,-2000.0,0,Net Returners,0,Net Returners,True
+1,1,-100.0,0,Net Returners,0,Net Returners,True
+1,1,0.0,0,Net Returners,0,Net Returners,True
+1,1,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,1,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,1,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,1,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,1,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,1,8000.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,1,40000.0,2,Champions,2,Champions,True
+1,1,570381.0,2,Champions,2,Champions,True
+1,2,-10954.0,0,Net Returners,0,Net Returners,True
+1,2,-2000.0,0,Net Returners,0,Net Returners,True
+1,2,-100.0,0,Net Returners,0,Net Returners,True
+1,2,0.0,0,Net Returners,0,Net Returners,True
+1,2,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,2,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,2,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,2,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,2,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,2,8000.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,2,40000.0,2,Champions,2,Champions,True
+1,2,570381.0,2,Champions,2,Champions,True
+1,3,-10954.0,0,Net Returners,0,Net Returners,True
+1,3,-2000.0,0,Net Returners,0,Net Returners,True
+1,3,-100.0,0,Net Returners,0,Net Returners,True
+1,3,0.0,0,Net Returners,0,Net Returners,True
+1,3,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,3,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,3,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,3,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,3,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,3,8000.0,2,Champions,2,Champions,True
+1,3,40000.0,2,Champions,2,Champions,True
+1,3,570381.0,2,Champions,2,Champions,True
+1,5,-10954.0,0,Net Returners,0,Net Returners,True
+1,5,-2000.0,0,Net Returners,0,Net Returners,True
+1,5,-100.0,0,Net Returners,0,Net Returners,True
+1,5,0.0,0,Net Returners,0,Net Returners,True
+1,5,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,5,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,5,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,5,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,5,2500.0,2,Champions,2,Champions,True
+1,5,8000.0,2,Champions,2,Champions,True
+1,5,40000.0,2,Champions,2,Champions,True
+1,5,570381.0,2,Champions,2,Champions,True
+1,8,-10954.0,0,Net Returners,0,Net Returners,True
+1,8,-2000.0,0,Net Returners,0,Net Returners,True
+1,8,-100.0,0,Net Returners,0,Net Returners,True
+1,8,0.0,0,Net Returners,0,Net Returners,True
+1,8,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,8,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,8,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,8,900.0,2,Champions,2,Champions,True
+1,8,2500.0,2,Champions,2,Champions,True
+1,8,8000.0,2,Champions,2,Champions,True
+1,8,40000.0,2,Champions,2,Champions,True
+1,8,570381.0,2,Champions,2,Champions,True
+1,15,-10954.0,0,Net Returners,0,Net Returners,True
+1,15,-2000.0,0,Net Returners,0,Net Returners,True
+1,15,-100.0,0,Net Returners,0,Net Returners,True
+1,15,0.0,0,Net Returners,0,Net Returners,True
+1,15,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,15,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+1,15,400.0,2,Champions,2,Champions,True
+1,15,900.0,2,Champions,2,Champions,True
+1,15,2500.0,2,Champions,2,Champions,True
+1,15,8000.0,2,Champions,2,Champions,True
+1,15,40000.0,2,Champions,2,Champions,True
+1,15,570381.0,2,Champions,2,Champions,True
+1,40,-10954.0,0,Net Returners,0,Net Returners,True
+1,40,-2000.0,0,Net Returners,0,Net Returners,True
+1,40,-100.0,0,Net Returners,0,Net Returners,True
+1,40,0.0,0,Net Returners,0,Net Returners,True
+1,40,25.0,2,Champions,2,Champions,True
+1,40,150.0,2,Champions,2,Champions,True
+1,40,400.0,2,Champions,2,Champions,True
+1,40,900.0,2,Champions,2,Champions,True
+1,40,2500.0,2,Champions,2,Champions,True
+1,40,8000.0,2,Champions,2,Champions,True
+1,40,40000.0,2,Champions,2,Champions,True
+1,40,570381.0,2,Champions,2,Champions,True
+1,150,-10954.0,0,Net Returners,0,Net Returners,True
+1,150,-2000.0,0,Net Returners,0,Net Returners,True
+1,150,-100.0,0,Net Returners,0,Net Returners,True
+1,150,0.0,0,Net Returners,0,Net Returners,True
+1,150,25.0,2,Champions,2,Champions,True
+1,150,150.0,2,Champions,2,Champions,True
+1,150,400.0,2,Champions,2,Champions,True
+1,150,900.0,2,Champions,2,Champions,True
+1,150,2500.0,2,Champions,2,Champions,True
+1,150,8000.0,2,Champions,2,Champions,True
+1,150,40000.0,2,Champions,2,Champions,True
+1,150,570381.0,2,Champions,2,Champions,True
+1,398,-10954.0,0,Net Returners,0,Net Returners,True
+1,398,-2000.0,0,Net Returners,0,Net Returners,True
+1,398,-100.0,0,Net Returners,0,Net Returners,True
+1,398,0.0,2,Champions,2,Champions,True
+1,398,25.0,2,Champions,2,Champions,True
+1,398,150.0,2,Champions,2,Champions,True
+1,398,400.0,2,Champions,2,Champions,True
+1,398,900.0,2,Champions,2,Champions,True
+1,398,2500.0,2,Champions,2,Champions,True
+1,398,8000.0,2,Champions,2,Champions,True
+1,398,40000.0,2,Champions,2,Champions,True
+1,398,570381.0,2,Champions,2,Champions,True
+15,1,-10954.0,0,Net Returners,0,Net Returners,True
+15,1,-2000.0,0,Net Returners,0,Net Returners,True
+15,1,-100.0,0,Net Returners,0,Net Returners,True
+15,1,0.0,0,Net Returners,0,Net Returners,True
+15,1,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,1,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,1,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,1,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,1,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,1,8000.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,1,40000.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,1,570381.0,2,Champions,2,Champions,True
+15,2,-10954.0,0,Net Returners,0,Net Returners,True
+15,2,-2000.0,0,Net Returners,0,Net Returners,True
+15,2,-100.0,0,Net Returners,0,Net Returners,True
+15,2,0.0,0,Net Returners,0,Net Returners,True
+15,2,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,2,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,2,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,2,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,2,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,2,8000.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,2,40000.0,2,Champions,2,Champions,True
+15,2,570381.0,2,Champions,2,Champions,True
+15,3,-10954.0,0,Net Returners,0,Net Returners,True
+15,3,-2000.0,0,Net Returners,0,Net Returners,True
+15,3,-100.0,0,Net Returners,0,Net Returners,True
+15,3,0.0,0,Net Returners,0,Net Returners,True
+15,3,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,3,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,3,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,3,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,3,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,3,8000.0,2,Champions,2,Champions,True
+15,3,40000.0,2,Champions,2,Champions,True
+15,3,570381.0,2,Champions,2,Champions,True
+15,5,-10954.0,0,Net Returners,0,Net Returners,True
+15,5,-2000.0,0,Net Returners,0,Net Returners,True
+15,5,-100.0,0,Net Returners,0,Net Returners,True
+15,5,0.0,0,Net Returners,0,Net Returners,True
+15,5,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,5,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,5,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,5,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,5,2500.0,2,Champions,2,Champions,True
+15,5,8000.0,2,Champions,2,Champions,True
+15,5,40000.0,2,Champions,2,Champions,True
+15,5,570381.0,2,Champions,2,Champions,True
+15,8,-10954.0,0,Net Returners,0,Net Returners,True
+15,8,-2000.0,0,Net Returners,0,Net Returners,True
+15,8,-100.0,0,Net Returners,0,Net Returners,True
+15,8,0.0,0,Net Returners,0,Net Returners,True
+15,8,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,8,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,8,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,8,900.0,2,Champions,2,Champions,True
+15,8,2500.0,2,Champions,2,Champions,True
+15,8,8000.0,2,Champions,2,Champions,True
+15,8,40000.0,2,Champions,2,Champions,True
+15,8,570381.0,2,Champions,2,Champions,True
+15,15,-10954.0,0,Net Returners,0,Net Returners,True
+15,15,-2000.0,0,Net Returners,0,Net Returners,True
+15,15,-100.0,0,Net Returners,0,Net Returners,True
+15,15,0.0,0,Net Returners,0,Net Returners,True
+15,15,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,15,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+15,15,400.0,2,Champions,2,Champions,True
+15,15,900.0,2,Champions,2,Champions,True
+15,15,2500.0,2,Champions,2,Champions,True
+15,15,8000.0,2,Champions,2,Champions,True
+15,15,40000.0,2,Champions,2,Champions,True
+15,15,570381.0,2,Champions,2,Champions,True
+15,40,-10954.0,0,Net Returners,0,Net Returners,True
+15,40,-2000.0,0,Net Returners,0,Net Returners,True
+15,40,-100.0,0,Net Returners,0,Net Returners,True
+15,40,0.0,0,Net Returners,0,Net Returners,True
+15,40,25.0,2,Champions,2,Champions,True
+15,40,150.0,2,Champions,2,Champions,True
+15,40,400.0,2,Champions,2,Champions,True
+15,40,900.0,2,Champions,2,Champions,True
+15,40,2500.0,2,Champions,2,Champions,True
+15,40,8000.0,2,Champions,2,Champions,True
+15,40,40000.0,2,Champions,2,Champions,True
+15,40,570381.0,2,Champions,2,Champions,True
+15,150,-10954.0,0,Net Returners,0,Net Returners,True
+15,150,-2000.0,0,Net Returners,0,Net Returners,True
+15,150,-100.0,0,Net Returners,0,Net Returners,True
+15,150,0.0,0,Net Returners,0,Net Returners,True
+15,150,25.0,2,Champions,2,Champions,True
+15,150,150.0,2,Champions,2,Champions,True
+15,150,400.0,2,Champions,2,Champions,True
+15,150,900.0,2,Champions,2,Champions,True
+15,150,2500.0,2,Champions,2,Champions,True
+15,150,8000.0,2,Champions,2,Champions,True
+15,150,40000.0,2,Champions,2,Champions,True
+15,150,570381.0,2,Champions,2,Champions,True
+15,398,-10954.0,0,Net Returners,0,Net Returners,True
+15,398,-2000.0,0,Net Returners,0,Net Returners,True
+15,398,-100.0,0,Net Returners,0,Net Returners,True
+15,398,0.0,2,Champions,2,Champions,True
+15,398,25.0,2,Champions,2,Champions,True
+15,398,150.0,2,Champions,2,Champions,True
+15,398,400.0,2,Champions,2,Champions,True
+15,398,900.0,2,Champions,2,Champions,True
+15,398,2500.0,2,Champions,2,Champions,True
+15,398,8000.0,2,Champions,2,Champions,True
+15,398,40000.0,2,Champions,2,Champions,True
+15,398,570381.0,2,Champions,2,Champions,True
+45,1,-10954.0,0,Net Returners,0,Net Returners,True
+45,1,-2000.0,0,Net Returners,0,Net Returners,True
+45,1,-100.0,0,Net Returners,0,Net Returners,True
+45,1,0.0,0,Net Returners,0,Net Returners,True
+45,1,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,1,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,1,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,1,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,1,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,1,8000.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,1,40000.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,1,570381.0,2,Champions,2,Champions,True
+45,2,-10954.0,0,Net Returners,0,Net Returners,True
+45,2,-2000.0,0,Net Returners,0,Net Returners,True
+45,2,-100.0,0,Net Returners,0,Net Returners,True
+45,2,0.0,0,Net Returners,0,Net Returners,True
+45,2,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,2,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,2,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,2,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,2,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,2,8000.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,2,40000.0,2,Champions,2,Champions,True
+45,2,570381.0,2,Champions,2,Champions,True
+45,3,-10954.0,0,Net Returners,0,Net Returners,True
+45,3,-2000.0,0,Net Returners,0,Net Returners,True
+45,3,-100.0,0,Net Returners,0,Net Returners,True
+45,3,0.0,0,Net Returners,0,Net Returners,True
+45,3,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,3,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,3,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,3,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,3,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,3,8000.0,2,Champions,2,Champions,True
+45,3,40000.0,2,Champions,2,Champions,True
+45,3,570381.0,2,Champions,2,Champions,True
+45,5,-10954.0,0,Net Returners,0,Net Returners,True
+45,5,-2000.0,0,Net Returners,0,Net Returners,True
+45,5,-100.0,0,Net Returners,0,Net Returners,True
+45,5,0.0,0,Net Returners,0,Net Returners,True
+45,5,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,5,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,5,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,5,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,5,2500.0,2,Champions,2,Champions,True
+45,5,8000.0,2,Champions,2,Champions,True
+45,5,40000.0,2,Champions,2,Champions,True
+45,5,570381.0,2,Champions,2,Champions,True
+45,8,-10954.0,0,Net Returners,0,Net Returners,True
+45,8,-2000.0,0,Net Returners,0,Net Returners,True
+45,8,-100.0,0,Net Returners,0,Net Returners,True
+45,8,0.0,0,Net Returners,0,Net Returners,True
+45,8,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,8,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,8,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,8,900.0,2,Champions,2,Champions,True
+45,8,2500.0,2,Champions,2,Champions,True
+45,8,8000.0,2,Champions,2,Champions,True
+45,8,40000.0,2,Champions,2,Champions,True
+45,8,570381.0,2,Champions,2,Champions,True
+45,15,-10954.0,0,Net Returners,0,Net Returners,True
+45,15,-2000.0,0,Net Returners,0,Net Returners,True
+45,15,-100.0,0,Net Returners,0,Net Returners,True
+45,15,0.0,0,Net Returners,0,Net Returners,True
+45,15,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,15,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+45,15,400.0,2,Champions,2,Champions,True
+45,15,900.0,2,Champions,2,Champions,True
+45,15,2500.0,2,Champions,2,Champions,True
+45,15,8000.0,2,Champions,2,Champions,True
+45,15,40000.0,2,Champions,2,Champions,True
+45,15,570381.0,2,Champions,2,Champions,True
+45,40,-10954.0,0,Net Returners,0,Net Returners,True
+45,40,-2000.0,0,Net Returners,0,Net Returners,True
+45,40,-100.0,0,Net Returners,0,Net Returners,True
+45,40,0.0,0,Net Returners,0,Net Returners,True
+45,40,25.0,2,Champions,2,Champions,True
+45,40,150.0,2,Champions,2,Champions,True
+45,40,400.0,2,Champions,2,Champions,True
+45,40,900.0,2,Champions,2,Champions,True
+45,40,2500.0,2,Champions,2,Champions,True
+45,40,8000.0,2,Champions,2,Champions,True
+45,40,40000.0,2,Champions,2,Champions,True
+45,40,570381.0,2,Champions,2,Champions,True
+45,150,-10954.0,0,Net Returners,0,Net Returners,True
+45,150,-2000.0,0,Net Returners,0,Net Returners,True
+45,150,-100.0,0,Net Returners,0,Net Returners,True
+45,150,0.0,0,Net Returners,0,Net Returners,True
+45,150,25.0,2,Champions,2,Champions,True
+45,150,150.0,2,Champions,2,Champions,True
+45,150,400.0,2,Champions,2,Champions,True
+45,150,900.0,2,Champions,2,Champions,True
+45,150,2500.0,2,Champions,2,Champions,True
+45,150,8000.0,2,Champions,2,Champions,True
+45,150,40000.0,2,Champions,2,Champions,True
+45,150,570381.0,2,Champions,2,Champions,True
+45,398,-10954.0,0,Net Returners,0,Net Returners,True
+45,398,-2000.0,0,Net Returners,0,Net Returners,True
+45,398,-100.0,0,Net Returners,0,Net Returners,True
+45,398,0.0,0,Net Returners,0,Net Returners,True
+45,398,25.0,2,Champions,2,Champions,True
+45,398,150.0,2,Champions,2,Champions,True
+45,398,400.0,2,Champions,2,Champions,True
+45,398,900.0,2,Champions,2,Champions,True
+45,398,2500.0,2,Champions,2,Champions,True
+45,398,8000.0,2,Champions,2,Champions,True
+45,398,40000.0,2,Champions,2,Champions,True
+45,398,570381.0,2,Champions,2,Champions,True
+90,1,-10954.0,0,Net Returners,0,Net Returners,True
+90,1,-2000.0,0,Net Returners,0,Net Returners,True
+90,1,-100.0,0,Net Returners,0,Net Returners,True
+90,1,0.0,0,Net Returners,0,Net Returners,True
+90,1,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,1,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,1,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,1,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,1,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,1,8000.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,1,40000.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,1,570381.0,2,Champions,2,Champions,True
+90,2,-10954.0,0,Net Returners,0,Net Returners,True
+90,2,-2000.0,0,Net Returners,0,Net Returners,True
+90,2,-100.0,0,Net Returners,0,Net Returners,True
+90,2,0.0,0,Net Returners,0,Net Returners,True
+90,2,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,2,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,2,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,2,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,2,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,2,8000.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,2,40000.0,2,Champions,2,Champions,True
+90,2,570381.0,2,Champions,2,Champions,True
+90,3,-10954.0,0,Net Returners,0,Net Returners,True
+90,3,-2000.0,0,Net Returners,0,Net Returners,True
+90,3,-100.0,0,Net Returners,0,Net Returners,True
+90,3,0.0,0,Net Returners,0,Net Returners,True
+90,3,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,3,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,3,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,3,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,3,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,3,8000.0,2,Champions,2,Champions,True
+90,3,40000.0,2,Champions,2,Champions,True
+90,3,570381.0,2,Champions,2,Champions,True
+90,5,-10954.0,0,Net Returners,0,Net Returners,True
+90,5,-2000.0,0,Net Returners,0,Net Returners,True
+90,5,-100.0,0,Net Returners,0,Net Returners,True
+90,5,0.0,0,Net Returners,0,Net Returners,True
+90,5,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,5,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,5,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,5,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,5,2500.0,2,Champions,2,Champions,True
+90,5,8000.0,2,Champions,2,Champions,True
+90,5,40000.0,2,Champions,2,Champions,True
+90,5,570381.0,2,Champions,2,Champions,True
+90,8,-10954.0,0,Net Returners,0,Net Returners,True
+90,8,-2000.0,0,Net Returners,0,Net Returners,True
+90,8,-100.0,0,Net Returners,0,Net Returners,True
+90,8,0.0,0,Net Returners,0,Net Returners,True
+90,8,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,8,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,8,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,8,900.0,2,Champions,2,Champions,True
+90,8,2500.0,2,Champions,2,Champions,True
+90,8,8000.0,2,Champions,2,Champions,True
+90,8,40000.0,2,Champions,2,Champions,True
+90,8,570381.0,2,Champions,2,Champions,True
+90,15,-10954.0,0,Net Returners,0,Net Returners,True
+90,15,-2000.0,0,Net Returners,0,Net Returners,True
+90,15,-100.0,0,Net Returners,0,Net Returners,True
+90,15,0.0,0,Net Returners,0,Net Returners,True
+90,15,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,15,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+90,15,400.0,2,Champions,2,Champions,True
+90,15,900.0,2,Champions,2,Champions,True
+90,15,2500.0,2,Champions,2,Champions,True
+90,15,8000.0,2,Champions,2,Champions,True
+90,15,40000.0,2,Champions,2,Champions,True
+90,15,570381.0,2,Champions,2,Champions,True
+90,40,-10954.0,0,Net Returners,0,Net Returners,True
+90,40,-2000.0,0,Net Returners,0,Net Returners,True
+90,40,-100.0,0,Net Returners,0,Net Returners,True
+90,40,0.0,0,Net Returners,0,Net Returners,True
+90,40,25.0,2,Champions,2,Champions,True
+90,40,150.0,2,Champions,2,Champions,True
+90,40,400.0,2,Champions,2,Champions,True
+90,40,900.0,2,Champions,2,Champions,True
+90,40,2500.0,2,Champions,2,Champions,True
+90,40,8000.0,2,Champions,2,Champions,True
+90,40,40000.0,2,Champions,2,Champions,True
+90,40,570381.0,2,Champions,2,Champions,True
+90,150,-10954.0,0,Net Returners,0,Net Returners,True
+90,150,-2000.0,0,Net Returners,0,Net Returners,True
+90,150,-100.0,0,Net Returners,0,Net Returners,True
+90,150,0.0,0,Net Returners,0,Net Returners,True
+90,150,25.0,2,Champions,2,Champions,True
+90,150,150.0,2,Champions,2,Champions,True
+90,150,400.0,2,Champions,2,Champions,True
+90,150,900.0,2,Champions,2,Champions,True
+90,150,2500.0,2,Champions,2,Champions,True
+90,150,8000.0,2,Champions,2,Champions,True
+90,150,40000.0,2,Champions,2,Champions,True
+90,150,570381.0,2,Champions,2,Champions,True
+90,398,-10954.0,0,Net Returners,0,Net Returners,True
+90,398,-2000.0,0,Net Returners,0,Net Returners,True
+90,398,-100.0,0,Net Returners,0,Net Returners,True
+90,398,0.0,0,Net Returners,0,Net Returners,True
+90,398,25.0,2,Champions,2,Champions,True
+90,398,150.0,2,Champions,2,Champions,True
+90,398,400.0,2,Champions,2,Champions,True
+90,398,900.0,2,Champions,2,Champions,True
+90,398,2500.0,2,Champions,2,Champions,True
+90,398,8000.0,2,Champions,2,Champions,True
+90,398,40000.0,2,Champions,2,Champions,True
+90,398,570381.0,2,Champions,2,Champions,True
+180,1,-10954.0,0,Net Returners,0,Net Returners,True
+180,1,-2000.0,0,Net Returners,0,Net Returners,True
+180,1,-100.0,0,Net Returners,0,Net Returners,True
+180,1,0.0,0,Net Returners,0,Net Returners,True
+180,1,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,1,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,1,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,1,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,1,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,1,8000.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,1,40000.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,1,570381.0,2,Champions,2,Champions,True
+180,2,-10954.0,0,Net Returners,0,Net Returners,True
+180,2,-2000.0,0,Net Returners,0,Net Returners,True
+180,2,-100.0,0,Net Returners,0,Net Returners,True
+180,2,0.0,0,Net Returners,0,Net Returners,True
+180,2,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,2,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,2,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,2,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,2,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,2,8000.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,2,40000.0,2,Champions,2,Champions,True
+180,2,570381.0,2,Champions,2,Champions,True
+180,3,-10954.0,0,Net Returners,0,Net Returners,True
+180,3,-2000.0,0,Net Returners,0,Net Returners,True
+180,3,-100.0,0,Net Returners,0,Net Returners,True
+180,3,0.0,0,Net Returners,0,Net Returners,True
+180,3,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,3,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,3,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,3,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,3,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,3,8000.0,2,Champions,2,Champions,True
+180,3,40000.0,2,Champions,2,Champions,True
+180,3,570381.0,2,Champions,2,Champions,True
+180,5,-10954.0,0,Net Returners,0,Net Returners,True
+180,5,-2000.0,0,Net Returners,0,Net Returners,True
+180,5,-100.0,0,Net Returners,0,Net Returners,True
+180,5,0.0,0,Net Returners,0,Net Returners,True
+180,5,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,5,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,5,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,5,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,5,2500.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,5,8000.0,2,Champions,2,Champions,True
+180,5,40000.0,2,Champions,2,Champions,True
+180,5,570381.0,2,Champions,2,Champions,True
+180,8,-10954.0,0,Net Returners,0,Net Returners,True
+180,8,-2000.0,0,Net Returners,0,Net Returners,True
+180,8,-100.0,0,Net Returners,0,Net Returners,True
+180,8,0.0,0,Net Returners,0,Net Returners,True
+180,8,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,8,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,8,400.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,8,900.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,8,2500.0,2,Champions,2,Champions,True
+180,8,8000.0,2,Champions,2,Champions,True
+180,8,40000.0,2,Champions,2,Champions,True
+180,8,570381.0,2,Champions,2,Champions,True
+180,15,-10954.0,0,Net Returners,0,Net Returners,True
+180,15,-2000.0,0,Net Returners,0,Net Returners,True
+180,15,-100.0,0,Net Returners,0,Net Returners,True
+180,15,0.0,0,Net Returners,0,Net Returners,True
+180,15,25.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,15,150.0,1,Potential Loyalists,1,Potential Loyalists,True
+180,15,400.0,2,Champions,2,Champions,True
+180,15,900.0,2,Champions,2,Champions,True
+180,15,2500.0,2,Champions,2,Champions,True
+180,15,8000.0,2,Champions,2,Champions,True
+180,15,40000.0,2,Champions,2,Champions,True
+180,15,570381.0,2,Champions,2,Champions,True
+180,40,-10954.0,0,Net Returners,0,Net Returners,True
+180,40,-2000.0,0,Net Returners,0,Net Returners,True
+180,40,-100.0,0,Net Returners,0,Net Returners,True
+180,40,0.0,0,Net Returners,0,Net Returners,True
+180,40,25.0,2,Champions,2,Champions,True
+180,40,150.0,2,Champions,2,Champions,True
+180,40,400.0,2,Champions,2,Champions,True
+180,40,900.0,2,Champions,2,Champions,True
+180,40,2500.0,2,Champions,2,Champions,True
+180,40,8000.0,2,Champions,2,Champions,True
+180,40,40000.0,2,Champions,2,Champions,True
+180,40,570381.0,2,Champions,2,Champions,True
+180,150,-10954.0,0,Net Returners,0,Net Returners,True
+180,150,-2000.0,0,Net Returners,0,Net Returners,True
+180,150,-100.0,0,Net Returners,0,Net Returners,True
+180,150,0.0,0,Net Returners,0,Net Returners,True
+180,150,25.0,2,Champions,2,Champions,True
+180,150,150.0,2,Champions,2,Champions,True
+180,150,400.0,2,Champions,2,Champions,True
+180,150,900.0,2,Champions,2,Champions,True
+180,150,2500.0,2,Champions,2,Champions,True
+180,150,8000.0,2,Champions,2,Champions,True
+180,150,40000.0,2,Champions,2,Champions,True
+180,150,570381.0,2,Champions,2,Champions,True
+180,398,-10954.0,0,Net Returners,0,Net Returners,True
+180,398,-2000.0,0,Net Returners,0,Net Returners,True
+180,398,-100.0,0,Net Returners,0,Net Returners,True
+180,398,0.0,0,Net Returners,0,Net Returners,True
+180,398,25.0,2,Champions,2,Champions,True
+180,398,150.0,2,Champions,2,Champions,True
+180,398,400.0,2,Champions,2,Champions,True
+180,398,900.0,2,Champions,2,Champions,True
+180,398,2500.0,2,Champions,2,Champions,True
+180,398,8000.0,2,Champions,2,Champions,True
+180,398,40000.0,2,Champions,2,Champions,True
+180,398,570381.0,2,Champions,2,Champions,True
+365,1,-10954.0,0,Net Returners,0,Net Returners,True
+365,1,-2000.0,0,Net Returners,0,Net Returners,True
+365,1,-100.0,0,Net Returners,0,Net Returners,True
+365,1,0.0,0,Net Returners,0,Net Returners,True
+365,1,25.0,3,Lost,3,Lost,True
+365,1,150.0,3,Lost,3,Lost,True
+365,1,400.0,3,Lost,3,Lost,True
+365,1,900.0,3,Lost,3,Lost,True
+365,1,2500.0,3,Lost,3,Lost,True
+365,1,8000.0,3,Lost,3,Lost,True
+365,1,40000.0,1,Potential Loyalists,1,Potential Loyalists,True
+365,1,570381.0,2,Champions,2,Champions,True
+365,2,-10954.0,0,Net Returners,0,Net Returners,True
+365,2,-2000.0,0,Net Returners,0,Net Returners,True
+365,2,-100.0,0,Net Returners,0,Net Returners,True
+365,2,0.0,0,Net Returners,0,Net Returners,True
+365,2,25.0,3,Lost,3,Lost,True
+365,2,150.0,3,Lost,3,Lost,True
+365,2,400.0,3,Lost,3,Lost,True
+365,2,900.0,3,Lost,3,Lost,True
+365,2,2500.0,3,Lost,3,Lost,True
+365,2,8000.0,3,Lost,3,Lost,True
+365,2,40000.0,2,Champions,2,Champions,True
+365,2,570381.0,2,Champions,2,Champions,True
+365,3,-10954.0,0,Net Returners,0,Net Returners,True
+365,3,-2000.0,0,Net Returners,0,Net Returners,True
+365,3,-100.0,0,Net Returners,0,Net Returners,True
+365,3,0.0,0,Net Returners,0,Net Returners,True
+365,3,25.0,3,Lost,3,Lost,True
+365,3,150.0,3,Lost,3,Lost,True
+365,3,400.0,3,Lost,3,Lost,True
+365,3,900.0,3,Lost,3,Lost,True
+365,3,2500.0,3,Lost,3,Lost,True
+365,3,8000.0,1,Potential Loyalists,1,Potential Loyalists,True
+365,3,40000.0,2,Champions,2,Champions,True
+365,3,570381.0,2,Champions,2,Champions,True
+365,5,-10954.0,0,Net Returners,0,Net Returners,True
+365,5,-2000.0,0,Net Returners,0,Net Returners,True
+365,5,-100.0,0,Net Returners,0,Net Returners,True
+365,5,0.0,0,Net Returners,0,Net Returners,True
+365,5,25.0,3,Lost,3,Lost,True
+365,5,150.0,3,Lost,3,Lost,True
+365,5,400.0,3,Lost,3,Lost,True
+365,5,900.0,3,Lost,3,Lost,True
+365,5,2500.0,3,Lost,3,Lost,True
+365,5,8000.0,2,Champions,2,Champions,True
+365,5,40000.0,2,Champions,2,Champions,True
+365,5,570381.0,2,Champions,2,Champions,True
+365,8,-10954.0,0,Net Returners,0,Net Returners,True
+365,8,-2000.0,0,Net Returners,0,Net Returners,True
+365,8,-100.0,0,Net Returners,0,Net Returners,True
+365,8,0.0,0,Net Returners,0,Net Returners,True
+365,8,25.0,3,Lost,3,Lost,True
+365,8,150.0,3,Lost,3,Lost,True
+365,8,400.0,3,Lost,3,Lost,True
+365,8,900.0,3,Lost,3,Lost,True
+365,8,2500.0,2,Champions,2,Champions,True
+365,8,8000.0,2,Champions,2,Champions,True
+365,8,40000.0,2,Champions,2,Champions,True
+365,8,570381.0,2,Champions,2,Champions,True
+365,15,-10954.0,0,Net Returners,0,Net Returners,True
+365,15,-2000.0,0,Net Returners,0,Net Returners,True
+365,15,-100.0,0,Net Returners,0,Net Returners,True
+365,15,0.0,0,Net Returners,0,Net Returners,True
+365,15,25.0,3,Lost,3,Lost,True
+365,15,150.0,3,Lost,3,Lost,True
+365,15,400.0,2,Champions,2,Champions,True
+365,15,900.0,2,Champions,2,Champions,True
+365,15,2500.0,2,Champions,2,Champions,True
+365,15,8000.0,2,Champions,2,Champions,True
+365,15,40000.0,2,Champions,2,Champions,True
+365,15,570381.0,2,Champions,2,Champions,True
+365,40,-10954.0,0,Net Returners,0,Net Returners,True
+365,40,-2000.0,0,Net Returners,0,Net Returners,True
+365,40,-100.0,0,Net Returners,0,Net Returners,True
+365,40,0.0,0,Net Returners,0,Net Returners,True
+365,40,25.0,2,Champions,2,Champions,True
+365,40,150.0,2,Champions,2,Champions,True
+365,40,400.0,2,Champions,2,Champions,True
+365,40,900.0,2,Champions,2,Champions,True
+365,40,2500.0,2,Champions,2,Champions,True
+365,40,8000.0,2,Champions,2,Champions,True
+365,40,40000.0,2,Champions,2,Champions,True
+365,40,570381.0,2,Champions,2,Champions,True
+365,150,-10954.0,0,Net Returners,0,Net Returners,True
+365,150,-2000.0,0,Net Returners,0,Net Returners,True
+365,150,-100.0,0,Net Returners,0,Net Returners,True
+365,150,0.0,0,Net Returners,0,Net Returners,True
+365,150,25.0,2,Champions,2,Champions,True
+365,150,150.0,2,Champions,2,Champions,True
+365,150,400.0,2,Champions,2,Champions,True
+365,150,900.0,2,Champions,2,Champions,True
+365,150,2500.0,2,Champions,2,Champions,True
+365,150,8000.0,2,Champions,2,Champions,True
+365,150,40000.0,2,Champions,2,Champions,True
+365,150,570381.0,2,Champions,2,Champions,True
+365,398,-10954.0,0,Net Returners,0,Net Returners,True
+365,398,-2000.0,0,Net Returners,0,Net Returners,True
+365,398,-100.0,0,Net Returners,0,Net Returners,True
+365,398,0.0,0,Net Returners,0,Net Returners,True
+365,398,25.0,2,Champions,2,Champions,True
+365,398,150.0,2,Champions,2,Champions,True
+365,398,400.0,2,Champions,2,Champions,True
+365,398,900.0,2,Champions,2,Champions,True
+365,398,2500.0,2,Champions,2,Champions,True
+365,398,8000.0,2,Champions,2,Champions,True
+365,398,40000.0,2,Champions,2,Champions,True
+365,398,570381.0,2,Champions,2,Champions,True
+540,1,-10954.0,0,Net Returners,0,Net Returners,True
+540,1,-2000.0,0,Net Returners,0,Net Returners,True
+540,1,-100.0,0,Net Returners,0,Net Returners,True
+540,1,0.0,0,Net Returners,0,Net Returners,True
+540,1,25.0,3,Lost,3,Lost,True
+540,1,150.0,3,Lost,3,Lost,True
+540,1,400.0,3,Lost,3,Lost,True
+540,1,900.0,3,Lost,3,Lost,True
+540,1,2500.0,3,Lost,3,Lost,True
+540,1,8000.0,3,Lost,3,Lost,True
+540,1,40000.0,3,Lost,3,Lost,True
+540,1,570381.0,2,Champions,2,Champions,True
+540,2,-10954.0,0,Net Returners,0,Net Returners,True
+540,2,-2000.0,0,Net Returners,0,Net Returners,True
+540,2,-100.0,0,Net Returners,0,Net Returners,True
+540,2,0.0,0,Net Returners,0,Net Returners,True
+540,2,25.0,3,Lost,3,Lost,True
+540,2,150.0,3,Lost,3,Lost,True
+540,2,400.0,3,Lost,3,Lost,True
+540,2,900.0,3,Lost,3,Lost,True
+540,2,2500.0,3,Lost,3,Lost,True
+540,2,8000.0,3,Lost,3,Lost,True
+540,2,40000.0,3,Lost,3,Lost,True
+540,2,570381.0,2,Champions,2,Champions,True
+540,3,-10954.0,0,Net Returners,0,Net Returners,True
+540,3,-2000.0,0,Net Returners,0,Net Returners,True
+540,3,-100.0,0,Net Returners,0,Net Returners,True
+540,3,0.0,0,Net Returners,0,Net Returners,True
+540,3,25.0,3,Lost,3,Lost,True
+540,3,150.0,3,Lost,3,Lost,True
+540,3,400.0,3,Lost,3,Lost,True
+540,3,900.0,3,Lost,3,Lost,True
+540,3,2500.0,3,Lost,3,Lost,True
+540,3,8000.0,3,Lost,3,Lost,True
+540,3,40000.0,3,Lost,3,Lost,True
+540,3,570381.0,2,Champions,2,Champions,True
+540,5,-10954.0,0,Net Returners,0,Net Returners,True
+540,5,-2000.0,0,Net Returners,0,Net Returners,True
+540,5,-100.0,0,Net Returners,0,Net Returners,True
+540,5,0.0,0,Net Returners,0,Net Returners,True
+540,5,25.0,3,Lost,3,Lost,True
+540,5,150.0,3,Lost,3,Lost,True
+540,5,400.0,3,Lost,3,Lost,True
+540,5,900.0,3,Lost,3,Lost,True
+540,5,2500.0,3,Lost,3,Lost,True
+540,5,8000.0,3,Lost,3,Lost,True
+540,5,40000.0,2,Champions,2,Champions,True
+540,5,570381.0,2,Champions,2,Champions,True
+540,8,-10954.0,0,Net Returners,0,Net Returners,True
+540,8,-2000.0,0,Net Returners,0,Net Returners,True
+540,8,-100.0,0,Net Returners,0,Net Returners,True
+540,8,0.0,0,Net Returners,0,Net Returners,True
+540,8,25.0,3,Lost,3,Lost,True
+540,8,150.0,3,Lost,3,Lost,True
+540,8,400.0,3,Lost,3,Lost,True
+540,8,900.0,3,Lost,3,Lost,True
+540,8,2500.0,3,Lost,3,Lost,True
+540,8,8000.0,2,Champions,2,Champions,True
+540,8,40000.0,2,Champions,2,Champions,True
+540,8,570381.0,2,Champions,2,Champions,True
+540,15,-10954.0,0,Net Returners,0,Net Returners,True
+540,15,-2000.0,0,Net Returners,0,Net Returners,True
+540,15,-100.0,0,Net Returners,0,Net Returners,True
+540,15,0.0,0,Net Returners,0,Net Returners,True
+540,15,25.0,3,Lost,3,Lost,True
+540,15,150.0,3,Lost,3,Lost,True
+540,15,400.0,3,Lost,3,Lost,True
+540,15,900.0,3,Lost,3,Lost,True
+540,15,2500.0,2,Champions,2,Champions,True
+540,15,8000.0,2,Champions,2,Champions,True
+540,15,40000.0,2,Champions,2,Champions,True
+540,15,570381.0,2,Champions,2,Champions,True
+540,40,-10954.0,0,Net Returners,0,Net Returners,True
+540,40,-2000.0,0,Net Returners,0,Net Returners,True
+540,40,-100.0,0,Net Returners,0,Net Returners,True
+540,40,0.0,0,Net Returners,0,Net Returners,True
+540,40,25.0,3,Lost,3,Lost,True
+540,40,150.0,2,Champions,2,Champions,True
+540,40,400.0,2,Champions,2,Champions,True
+540,40,900.0,2,Champions,2,Champions,True
+540,40,2500.0,2,Champions,2,Champions,True
+540,40,8000.0,2,Champions,2,Champions,True
+540,40,40000.0,2,Champions,2,Champions,True
+540,40,570381.0,2,Champions,2,Champions,True
+540,150,-10954.0,0,Net Returners,0,Net Returners,True
+540,150,-2000.0,0,Net Returners,0,Net Returners,True
+540,150,-100.0,0,Net Returners,0,Net Returners,True
+540,150,0.0,0,Net Returners,0,Net Returners,True
+540,150,25.0,2,Champions,2,Champions,True
+540,150,150.0,2,Champions,2,Champions,True
+540,150,400.0,2,Champions,2,Champions,True
+540,150,900.0,2,Champions,2,Champions,True
+540,150,2500.0,2,Champions,2,Champions,True
+540,150,8000.0,2,Champions,2,Champions,True
+540,150,40000.0,2,Champions,2,Champions,True
+540,150,570381.0,2,Champions,2,Champions,True
+540,398,-10954.0,0,Net Returners,0,Net Returners,True
+540,398,-2000.0,0,Net Returners,0,Net Returners,True
+540,398,-100.0,0,Net Returners,0,Net Returners,True
+540,398,0.0,0,Net Returners,0,Net Returners,True
+540,398,25.0,2,Champions,2,Champions,True
+540,398,150.0,2,Champions,2,Champions,True
+540,398,400.0,2,Champions,2,Champions,True
+540,398,900.0,2,Champions,2,Champions,True
+540,398,2500.0,2,Champions,2,Champions,True
+540,398,8000.0,2,Champions,2,Champions,True
+540,398,40000.0,2,Champions,2,Champions,True
+540,398,570381.0,2,Champions,2,Champions,True
+739,1,-10954.0,0,Net Returners,0,Net Returners,True
+739,1,-2000.0,0,Net Returners,0,Net Returners,True
+739,1,-100.0,0,Net Returners,0,Net Returners,True
+739,1,0.0,0,Net Returners,0,Net Returners,True
+739,1,25.0,3,Lost,3,Lost,True
+739,1,150.0,3,Lost,3,Lost,True
+739,1,400.0,3,Lost,3,Lost,True
+739,1,900.0,3,Lost,3,Lost,True
+739,1,2500.0,3,Lost,3,Lost,True
+739,1,8000.0,3,Lost,3,Lost,True
+739,1,40000.0,3,Lost,3,Lost,True
+739,1,570381.0,3,Lost,3,Lost,True
+739,2,-10954.0,0,Net Returners,0,Net Returners,True
+739,2,-2000.0,0,Net Returners,0,Net Returners,True
+739,2,-100.0,0,Net Returners,0,Net Returners,True
+739,2,0.0,0,Net Returners,0,Net Returners,True
+739,2,25.0,3,Lost,3,Lost,True
+739,2,150.0,3,Lost,3,Lost,True
+739,2,400.0,3,Lost,3,Lost,True
+739,2,900.0,3,Lost,3,Lost,True
+739,2,2500.0,3,Lost,3,Lost,True
+739,2,8000.0,3,Lost,3,Lost,True
+739,2,40000.0,3,Lost,3,Lost,True
+739,2,570381.0,3,Lost,3,Lost,True
+739,3,-10954.0,0,Net Returners,0,Net Returners,True
+739,3,-2000.0,0,Net Returners,0,Net Returners,True
+739,3,-100.0,0,Net Returners,0,Net Returners,True
+739,3,0.0,0,Net Returners,0,Net Returners,True
+739,3,25.0,3,Lost,3,Lost,True
+739,3,150.0,3,Lost,3,Lost,True
+739,3,400.0,3,Lost,3,Lost,True
+739,3,900.0,3,Lost,3,Lost,True
+739,3,2500.0,3,Lost,3,Lost,True
+739,3,8000.0,3,Lost,3,Lost,True
+739,3,40000.0,3,Lost,3,Lost,True
+739,3,570381.0,2,Champions,2,Champions,True
+739,5,-10954.0,0,Net Returners,0,Net Returners,True
+739,5,-2000.0,0,Net Returners,0,Net Returners,True
+739,5,-100.0,0,Net Returners,0,Net Returners,True
+739,5,0.0,0,Net Returners,0,Net Returners,True
+739,5,25.0,3,Lost,3,Lost,True
+739,5,150.0,3,Lost,3,Lost,True
+739,5,400.0,3,Lost,3,Lost,True
+739,5,900.0,3,Lost,3,Lost,True
+739,5,2500.0,3,Lost,3,Lost,True
+739,5,8000.0,3,Lost,3,Lost,True
+739,5,40000.0,3,Lost,3,Lost,True
+739,5,570381.0,2,Champions,2,Champions,True
+739,8,-10954.0,0,Net Returners,0,Net Returners,True
+739,8,-2000.0,0,Net Returners,0,Net Returners,True
+739,8,-100.0,0,Net Returners,0,Net Returners,True
+739,8,0.0,0,Net Returners,0,Net Returners,True
+739,8,25.0,3,Lost,3,Lost,True
+739,8,150.0,3,Lost,3,Lost,True
+739,8,400.0,3,Lost,3,Lost,True
+739,8,900.0,3,Lost,3,Lost,True
+739,8,2500.0,3,Lost,3,Lost,True
+739,8,8000.0,3,Lost,3,Lost,True
+739,8,40000.0,3,Lost,3,Lost,True
+739,8,570381.0,2,Champions,2,Champions,True
+739,15,-10954.0,0,Net Returners,0,Net Returners,True
+739,15,-2000.0,0,Net Returners,0,Net Returners,True
+739,15,-100.0,0,Net Returners,0,Net Returners,True
+739,15,0.0,0,Net Returners,0,Net Returners,True
+739,15,25.0,3,Lost,3,Lost,True
+739,15,150.0,3,Lost,3,Lost,True
+739,15,400.0,3,Lost,3,Lost,True
+739,15,900.0,3,Lost,3,Lost,True
+739,15,2500.0,3,Lost,3,Lost,True
+739,15,8000.0,3,Lost,3,Lost,True
+739,15,40000.0,2,Champions,2,Champions,True
+739,15,570381.0,2,Champions,2,Champions,True
+739,40,-10954.0,0,Net Returners,0,Net Returners,True
+739,40,-2000.0,0,Net Returners,0,Net Returners,True
+739,40,-100.0,0,Net Returners,0,Net Returners,True
+739,40,0.0,0,Net Returners,0,Net Returners,True
+739,40,25.0,3,Lost,3,Lost,True
+739,40,150.0,3,Lost,3,Lost,True
+739,40,400.0,3,Lost,3,Lost,True
+739,40,900.0,3,Lost,3,Lost,True
+739,40,2500.0,2,Champions,2,Champions,True
+739,40,8000.0,2,Champions,2,Champions,True
+739,40,40000.0,2,Champions,2,Champions,True
+739,40,570381.0,2,Champions,2,Champions,True
+739,150,-10954.0,0,Net Returners,0,Net Returners,True
+739,150,-2000.0,0,Net Returners,0,Net Returners,True
+739,150,-100.0,0,Net Returners,0,Net Returners,True
+739,150,0.0,0,Net Returners,0,Net Returners,True
+739,150,25.0,3,Lost,3,Lost,True
+739,150,150.0,2,Champions,2,Champions,True
+739,150,400.0,2,Champions,2,Champions,True
+739,150,900.0,2,Champions,2,Champions,True
+739,150,2500.0,2,Champions,2,Champions,True
+739,150,8000.0,2,Champions,2,Champions,True
+739,150,40000.0,2,Champions,2,Champions,True
+739,150,570381.0,2,Champions,2,Champions,True
+739,398,-10954.0,0,Net Returners,0,Net Returners,True
+739,398,-2000.0,0,Net Returners,0,Net Returners,True
+739,398,-100.0,0,Net Returners,0,Net Returners,True
+739,398,0.0,0,Net Returners,0,Net Returners,True
+739,398,25.0,2,Champions,2,Champions,True
+739,398,150.0,2,Champions,2,Champions,True
+739,398,400.0,2,Champions,2,Champions,True
+739,398,900.0,2,Champions,2,Champions,True
+739,398,2500.0,2,Champions,2,Champions,True
+739,398,8000.0,2,Champions,2,Champions,True
+739,398,40000.0,2,Champions,2,Champions,True
+739,398,570381.0,2,Champions,2,Champions,True
+718,272,120.01,2,Champions,2,Champions,True
+244,3,55946.62,2,Champions,2,Champions,True
+218,2,3609.9,1,Potential Loyalists,1,Potential Loyalists,True
+381,324,-67.14,0,Net Returners,0,Net Returners,True
+283,123,-11.57,0,Net Returners,0,Net Returners,True
+426,5,32813.65,2,Champions,2,Champions,True
+432,67,-9712.46,0,Net Returners,0,Net Returners,True
+593,47,10082.96,2,Champions,2,Champions,True
+606,13,5847.35,2,Champions,2,Champions,True
+703,12,2.5,0,Net Returners,0,Net Returners,True
+2,148,-10.78,0,Net Returners,0,Net Returners,True
+512,7,-19.52,0,Net Returners,0,Net Returners,True
+336,3,-33.91,0,Net Returners,0,Net Returners,True
+495,27,1.09,0,Net Returners,0,Net Returners,True
+394,1,6.98,3,Lost,3,Lost,True
+569,78,23.08,3,Lost,3,Lost,True
+591,310,513255.7,2,Champions,2,Champions,True
+12,17,5294.04,2,Champions,2,Champions,True
+352,75,112.31,2,Champions,2,Champions,True
+303,23,442877.76,2,Champions,2,Champions,True
+690,2,-84.18,0,Net Returners,0,Net Returners,True
+541,29,-294.07,0,Net Returners,0,Net Returners,True
+298,265,90.17,2,Champions,2,Champions,True
+413,1,-4059.69,0,Net Returners,0,Net Returners,True
+676,44,-4891.26,0,Net Returners,0,Net Returners,True
+335,27,9.08,3,Lost,3,Lost,True
+563,35,2.36,0,Net Returners,0,Net Returners,True
+55,4,87739.01,2,Champions,2,Champions,True
+9,193,131.83,2,Champions,2,Champions,True
+145,3,8.91,1,Potential Loyalists,1,Potential Loyalists,True
+550,89,5.72,3,Lost,3,Lost,True
+336,69,-40.2,0,Net Returners,0,Net Returners,True
+81,125,-8382.7,0,Net Returners,0,Net Returners,True
+410,16,-141.78,0,Net Returners,0,Net Returners,True
+611,135,546.48,2,Champions,2,Champions,True
+459,58,-117.67,0,Net Returners,0,Net Returners,True
+483,11,-1.63,0,Net Returners,0,Net Returners,True
+475,28,-10053.67,0,Net Returners,0,Net Returners,True
+215,86,12301.73,2,Champions,2,Champions,True
+293,10,-334.93,0,Net Returners,0,Net Returners,True
+314,92,-25.2,0,Net Returners,0,Net Returners,True
+345,20,38233.37,2,Champions,2,Champions,True
+46,141,7.99,2,Champions,2,Champions,True
+250,10,18091.23,2,Champions,2,Champions,True
+279,110,167.28,2,Champions,2,Champions,True
+625,15,1679.65,3,Lost,3,Lost,True
+558,1,-1388.6,0,Net Returners,0,Net Returners,True
+527,10,17.22,3,Lost,3,Lost,True
+635,32,7.59,3,Lost,3,Lost,True
+636,28,31215.53,2,Champions,2,Champions,True
+615,58,-2.17,0,Net Returners,0,Net Returners,True
+492,33,64.96,3,Lost,3,Lost,True
+281,3,-2874.19,0,Net Returners,0,Net Returners,True
+311,6,-0.75,0,Net Returners,0,Net Returners,True
+471,13,-6.5,0,Net Returners,0,Net Returners,True
+217,396,-368.81,0,Net Returners,0,Net Returners,True
+378,15,9030.05,2,Champions,2,Champions,True
+261,9,-1.1,0,Net Returners,0,Net Returners,True
+183,291,351780.24,2,Champions,2,Champions,True
+430,205,53.83,2,Champions,2,Champions,True
+633,5,76.02,3,Lost,3,Lost,True
+279,199,160.87,2,Champions,2,Champions,True
+230,61,384.27,2,Champions,2,Champions,True
+365,2,-363.94,0,Net Returners,0,Net Returners,True
+166,7,0.88,0,Net Returners,0,Net Returners,True
+641,19,-48.3,0,Net Returners,0,Net Returners,True
+56,12,-0.25,0,Net Returners,0,Net Returners,True
+147,142,-1234.61,0,Net Returners,0,Net Returners,True
+345,17,274997.95,2,Champions,2,Champions,True
+612,99,-84.77,0,Net Returners,0,Net Returners,True
+501,9,345.65,3,Lost,3,Lost,True
+339,26,-11.5,0,Net Returners,0,Net Returners,True
+223,7,33203.38,2,Champions,2,Champions,True
+149,69,278.48,2,Champions,2,Champions,True
+593,1,-561.32,0,Net Returners,0,Net Returners,True
+570,80,17263.82,2,Champions,2,Champions,True
+440,14,164156.44,2,Champions,2,Champions,True
+605,1,65075.81,3,Lost,3,Lost,True
+107,4,33.71,1,Potential Loyalists,1,Potential Loyalists,True
+505,47,-410.53,0,Net Returners,0,Net Returners,True
+283,45,-141.59,0,Net Returners,0,Net Returners,True
+279,5,111777.35,2,Champions,2,Champions,True
+216,23,22.45,1,Potential Loyalists,1,Potential Loyalists,True
+353,44,-185.52,0,Net Returners,0,Net Returners,True
+122,317,41583.51,2,Champions,2,Champions,True
+151,6,174.47,1,Potential Loyalists,1,Potential Loyalists,True
+635,5,33.7,3,Lost,3,Lost,True
+227,1,-1.26,0,Net Returners,0,Net Returners,True
+474,102,-0.03,0,Net Returners,0,Net Returners,True
+313,70,-48.38,0,Net Returners,0,Net Returners,True
+597,2,-4635.93,0,Net Returners,0,Net Returners,True
+145,7,34846.41,2,Champions,2,Champions,True
+587,19,2.48,0,Net Returners,0,Net Returners,True
+568,251,20.1,2,Champions,2,Champions,True
+209,41,-6.65,0,Net Returners,0,Net Returners,True
+486,99,2083.69,2,Champions,2,Champions,True
+293,8,-6195.94,0,Net Returners,0,Net Returners,True
+555,5,-1.48,0,Net Returners,0,Net Returners,True
+667,19,-5516.06,0,Net Returners,0,Net Returners,True
+324,2,-683.56,0,Net Returners,0,Net Returners,True
+284,46,270814.41,2,Champions,2,Champions,True
+327,2,251.78,3,Lost,3,Lost,True
+608,3,0.43,0,Net Returners,0,Net Returners,True
+103,5,11.31,1,Potential Loyalists,1,Potential Loyalists,True
+641,1,32267.53,3,Lost,3,Lost,True
+711,3,-3.66,0,Net Returners,0,Net Returners,True
+296,17,54.21,1,Potential Loyalists,1,Potential Loyalists,True
+122,1,452.54,1,Potential Loyalists,1,Potential Loyalists,True
+98,3,-2.62,0,Net Returners,0,Net Returners,True
+339,5,10.09,3,Lost,3,Lost,True
+565,3,2852.58,3,Lost,3,Lost,True
+586,40,73275.38,2,Champions,2,Champions,True
+109,12,-361.69,0,Net Returners,0,Net Returners,True
+301,133,126576.15,2,Champions,2,Champions,True
+497,252,-9731.41,0,Net Returners,0,Net Returners,True
+119,210,2162.85,2,Champions,2,Champions,True
+434,1,7920.85,3,Lost,3,Lost,True
+494,53,-499.68,0,Net Returners,0,Net Returners,True
+727,102,0.16,0,Net Returners,0,Net Returners,True
+444,4,8812.4,3,Lost,3,Lost,True
+77,201,-7927.23,0,Net Returners,0,Net Returners,True
+705,2,129.56,3,Lost,3,Lost,True
+205,1,5337.41,1,Potential Loyalists,1,Potential Loyalists,True
+233,145,8.66,2,Champions,2,Champions,True
+503,374,1172.69,2,Champions,2,Champions,True
+677,39,-65.3,0,Net Returners,0,Net Returners,True
+564,58,-123.38,0,Net Returners,0,Net Returners,True
+493,30,-2.04,0,Net Returners,0,Net Returners,True
+148,38,-190.41,0,Net Returners,0,Net Returners,True
+704,7,-3.47,0,Net Returners,0,Net Returners,True
+282,1,176344.0,2,Champions,2,Champions,True
+380,76,36.66,2,Champions,2,Champions,True
+193,12,-4.11,0,Net Returners,0,Net Returners,True
+513,164,-22.98,0,Net Returners,0,Net Returners,True
+704,8,192622.06,2,Champions,2,Champions,True
+559,2,1.06,0,Net Returners,0,Net Returners,True
+310,3,365089.9,2,Champions,2,Champions,True
+98,6,9.23,1,Potential Loyalists,1,Potential Loyalists,True
+720,259,10.61,2,Champions,2,Champions,True
+331,5,55103.62,2,Champions,2,Champions,True
+314,59,1717.84,2,Champions,2,Champions,True
+665,166,43.42,2,Champions,2,Champions,True
+138,1,0.38,0,Net Returners,0,Net Returners,True
+299,111,36428.58,2,Champions,2,Champions,True
+698,2,-0.02,0,Net Returners,0,Net Returners,True
+182,120,99530.4,2,Champions,2,Champions,True
+36,4,-2321.66,0,Net Returners,0,Net Returners,True
+508,5,0.49,0,Net Returners,0,Net Returners,True
+562,5,10.19,3,Lost,3,Lost,True
+695,67,187897.33,2,Champions,2,Champions,True
+313,132,-37.09,0,Net Returners,0,Net Returners,True
+96,2,7158.41,1,Potential Loyalists,1,Potential Loyalists,True
+676,1,384.46,3,Lost,3,Lost,True
+382,27,962.23,2,Champions,2,Champions,True
+112,2,133.02,1,Potential Loyalists,1,Potential Loyalists,True
+626,5,299147.08,2,Champions,2,Champions,True
+555,38,-5.04,0,Net Returners,0,Net Returners,True
+566,7,-0.38,0,Net Returners,0,Net Returners,True
+431,15,-111.66,0,Net Returners,0,Net Returners,True
+465,175,-3485.4,0,Net Returners,0,Net Returners,True
+682,93,-88.92,0,Net Returners,0,Net Returners,True
+217,45,84432.72,2,Champions,2,Champions,True
+149,10,15455.84,2,Champions,2,Champions,True
+548,77,-866.18,0,Net Returners,0,Net Returners,True
+125,10,73.83,1,Potential Loyalists,1,Potential Loyalists,True
+517,1,3.51,0,Net Returners,0,Net Returners,True
+241,72,59.96,2,Champions,2,Champions,True
+712,3,260.56,3,Lost,3,Lost,True
+670,5,-9.86,0,Net Returners,0,Net Returners,True
+541,17,237626.96,2,Champions,2,Champions,True
+39,15,2.34,0,Net Returners,0,Net Returners,True
+636,6,128.5,3,Lost,3,Lost,True
+445,2,151.07,3,Lost,3,Lost,True
+226,4,-172.0,0,Net Returners,0,Net Returners,True
+448,3,-2709.63,0,Net Returners,0,Net Returners,True
+201,1,-0.02,0,Net Returners,0,Net Returners,True
+589,4,2775.31,3,Lost,3,Lost,True
+345,83,8805.55,2,Champions,2,Champions,True
+659,5,1287.53,3,Lost,3,Lost,True
+682,31,-850.69,0,Net Returners,0,Net Returners,True
+409,2,80510.24,2,Champions,2,Champions,True
+375,2,6540.52,3,Lost,3,Lost,True
+632,17,36022.99,2,Champions,2,Champions,True
+654,124,11.19,3,Lost,3,Lost,True
+258,35,84759.0,2,Champions,2,Champions,True
+50,178,-3818.95,0,Net Returners,0,Net Returners,True
+703,1,-5523.71,0,Net Returners,0,Net Returners,True
+641,23,-6932.63,0,Net Returners,0,Net Returners,True
+173,95,-35.6,0,Net Returners,0,Net Returners,True
+273,2,-39.24,0,Net Returners,0,Net Returners,True
+284,130,-158.46,0,Net Returners,0,Net Returners,True
+196,17,31.69,1,Potential Loyalists,1,Potential Loyalists,True
+724,330,-4539.85,0,Net Returners,0,Net Returners,True
+335,7,54.33,3,Lost,3,Lost,True
+299,10,-257.9,0,Net Returners,0,Net Returners,True
+31,3,396.84,1,Potential Loyalists,1,Potential Loyalists,True
+132,30,-6799.5,0,Net Returners,0,Net Returners,True
+61,301,-8.94,0,Net Returners,0,Net Returners,True
+423,48,141434.07,2,Champions,2,Champions,True
+429,7,16.13,3,Lost,3,Lost,True
+454,90,8112.59,2,Champions,2,Champions,True
+423,34,253.29,2,Champions,2,Champions,True
+53,27,86.57,2,Champions,2,Champions,True
+594,3,-145.53,0,Net Returners,0,Net Returners,True
+340,19,37.57,3,Lost,3,Lost,True
+431,3,-4468.68,0,Net Returners,0,Net Returners,True
+395,133,6485.85,2,Champions,2,Champions,True
+458,2,230866.49,2,Champions,2,Champions,True
+611,81,21117.5,2,Champions,2,Champions,True
+403,11,-3484.96,0,Net Returners,0,Net Returners,True
+305,9,-4.28,0,Net Returners,0,Net Returners,True
+200,26,-7.41,0,Net Returners,0,Net Returners,True
+303,28,-860.12,0,Net Returners,0,Net Returners,True
+508,2,124.22,3,Lost,3,Lost,True
+614,252,5898.85,2,Champions,2,Champions,True
+605,2,-8.26,0,Net Returners,0,Net Returners,True
+284,3,25753.08,2,Champions,2,Champions,True
+185,161,5854.94,2,Champions,2,Champions,True
+136,1,-593.63,0,Net Returners,0,Net Returners,True
+673,7,2958.2,3,Lost,3,Lost,True
+517,17,40258.34,2,Champions,2,Champions,True
+143,249,-126.9,0,Net Returners,0,Net Returners,True
+697,3,36.92,3,Lost,3,Lost,True
+52,18,163.65,2,Champions,2,Champions,True
+721,87,83.82,3,Lost,3,Lost,True
+388,14,-1247.45,0,Net Returners,0,Net Returners,True
+515,8,272.11,3,Lost,3,Lost,True
+105,358,140.26,2,Champions,2,Champions,True
+564,2,10705.62,3,Lost,3,Lost,True
+555,126,6761.93,2,Champions,2,Champions,True
+194,108,-5.84,0,Net Returners,0,Net Returners,True
+230,1,1076.25,1,Potential Loyalists,1,Potential Loyalists,True
+357,3,28480.64,2,Champions,2,Champions,True
+644,15,50815.27,2,Champions,2,Champions,True
+447,21,-285.55,0,Net Returners,0,Net Returners,True
+490,3,-5989.09,0,Net Returners,0,Net Returners,True
+369,5,215.09,3,Lost,3,Lost,True
+103,1,-85.41,0,Net Returners,0,Net Returners,True
+634,2,29.32,3,Lost,3,Lost,True
+161,16,163625.58,2,Champions,2,Champions,True
+168,34,-1.11,0,Net Returners,0,Net Returners,True
+264,5,-35.6,0,Net Returners,0,Net Returners,True
+283,7,1.7,0,Net Returners,0,Net Returners,True
+26,92,248.85,2,Champions,2,Champions,True
+571,11,-1118.03,0,Net Returners,0,Net Returners,True
+190,92,-1.05,0,Net Returners,0,Net Returners,True
+640,202,-535.24,0,Net Returners,0,Net Returners,True
+301,244,279.95,2,Champions,2,Champions,True
+289,82,12442.57,2,Champions,2,Champions,True
+230,5,-1.23,0,Net Returners,0,Net Returners,True
+331,14,-1.5,0,Net Returners,0,Net Returners,True
+104,37,16.57,1,Potential Loyalists,1,Potential Loyalists,True
+588,2,-84.67,0,Net Returners,0,Net Returners,True
+692,71,-40.3,0,Net Returners,0,Net Returners,True
+609,2,-5.44,0,Net Returners,0,Net Returners,True
+352,338,1.76,2,Champions,2,Champions,True
+146,2,-1738.7,0,Net Returners,0,Net Returners,True
+515,226,2150.91,2,Champions,2,Champions,True
+725,2,41.85,3,Lost,3,Lost,True
+77,7,-11.7,0,Net Returners,0,Net Returners,True
+35,1,-1902.26,0,Net Returners,0,Net Returners,True
+694,244,2722.66,2,Champions,2,Champions,True
+260,1,-568.16,0,Net Returners,0,Net Returners,True
+452,30,-541.5,0,Net Returners,0,Net Returners,True
+683,29,-573.25,0,Net Returners,0,Net Returners,True
+340,83,-1749.29,0,Net Returners,0,Net Returners,True
+626,391,68811.99,2,Champions,2,Champions,True
+502,3,-24.24,0,Net Returners,0,Net Returners,True
+680,12,-9.92,0,Net Returners,0,Net Returners,True
+601,109,13087.79,2,Champions,2,Champions,True
+520,379,106.69,2,Champions,2,Champions,True
+660,5,-159.76,0,Net Returners,0,Net Returners,True
+160,283,0.66,2,Champions,2,Champions,True
+335,288,41457.64,2,Champions,2,Champions,True
+498,278,-1.31,0,Net Returners,0,Net Returners,True
+276,11,836.46,2,Champions,2,Champions,True
+554,93,-1231.73,0,Net Returners,0,Net Returners,True
+277,17,1212.39,2,Champions,2,Champions,True
+305,10,3674.62,2,Champions,2,Champions,True
+332,13,11169.6,2,Champions,2,Champions,True
+545,1,365.22,3,Lost,3,Lost,True
+104,91,-1.56,0,Net Returners,0,Net Returners,True
+33,56,-2569.92,0,Net Returners,0,Net Returners,True
+418,122,10.01,2,Champions,2,Champions,True
+375,4,2393.0,3,Lost,3,Lost,True
+171,5,-146.91,0,Net Returners,0,Net Returners,True
+321,95,-26.01,0,Net Returners,0,Net Returners,True
+225,9,15.27,1,Potential Loyalists,1,Potential Loyalists,True
+369,45,1947.62,2,Champions,2,Champions,True
+239,3,55161.07,2,Champions,2,Champions,True
+189,65,-640.96,0,Net Returners,0,Net Returners,True
+79,93,-170.52,0,Net Returners,0,Net Returners,True
+227,45,6182.0,2,Champions,2,Champions,True
+220,1,186.53,1,Potential Loyalists,1,Potential Loyalists,True
+548,32,1050.46,2,Champions,2,Champions,True
+299,5,528177.6,2,Champions,2,Champions,True
+491,38,144134.35,2,Champions,2,Champions,True
+258,34,16484.15,2,Champions,2,Champions,True
+565,69,3728.25,2,Champions,2,Champions,True
+114,2,-0.48,0,Net Returners,0,Net Returners,True
+413,3,173.12,3,Lost,3,Lost,True
+717,5,-169.84,0,Net Returners,0,Net Returners,True
+574,378,2505.39,2,Champions,2,Champions,True
+149,6,2405.49,2,Champions,2,Champions,True
+334,376,1058.13,2,Champions,2,Champions,True
+448,295,1.08,0,Net Returners,0,Net Returners,True
+585,23,-1.16,0,Net Returners,0,Net Returners,True
+32,37,0.18,0,Net Returners,0,Net Returners,True
+207,7,-5156.46,0,Net Returners,0,Net Returners,True
+520,7,16972.67,2,Champions,2,Champions,True
+691,1,17.74,3,Lost,3,Lost,True
+4,27,-0.75,0,Net Returners,0,Net Returners,True
+110,3,20.29,1,Potential Loyalists,1,Potential Loyalists,True
+57,7,1066.41,1,Potential Loyalists,1,Potential Loyalists,True
+406,1,-1.01,0,Net Returners,0,Net Returners,True
+53,257,12467.33,2,Champions,2,Champions,True
+723,3,92400.5,3,Lost,3,Lost,True
+322,69,-0.76,0,Net Returners,0,Net Returners,True
+658,4,-487.94,0,Net Returners,0,Net Returners,True
+7,315,2555.56,2,Champions,2,Champions,True
+483,45,484559.11,2,Champions,2,Champions,True
+664,2,-387.72,0,Net Returners,0,Net Returners,True
+646,1,871.04,3,Lost,3,Lost,True
+236,4,11058.47,2,Champions,2,Champions,True
+733,2,94739.55,3,Lost,3,Lost,True
+19,44,-676.05,0,Net Returners,0,Net Returners,True
+152,3,-1378.79,0,Net Returners,0,Net Returners,True
+75,222,432138.69,2,Champions,2,Champions,True
+317,7,-785.15,0,Net Returners,0,Net Returners,True
+248,2,-201.96,0,Net Returners,0,Net Returners,True
+482,57,38.06,2,Champions,2,Champions,True
+589,26,1.15,0,Net Returners,0,Net Returners,True
+497,2,2040.3,3,Lost,3,Lost,True
+457,5,-147.85,0,Net Returners,0,Net Returners,True
+172,299,82481.88,2,Champions,2,Champions,True
+432,133,-80.63,0,Net Returners,0,Net Returners,True
+678,22,3112.34,2,Champions,2,Champions,True
+474,1,-2380.63,0,Net Returners,0,Net Returners,True
+91,1,2.96,0,Net Returners,0,Net Returners,True
+659,2,-5248.09,0,Net Returners,0,Net Returners,True
+278,129,-8.24,0,Net Returners,0,Net Returners,True
+513,111,-8.58,0,Net Returners,0,Net Returners,True
+196,3,1021.83,1,Potential Loyalists,1,Potential Loyalists,True
+335,1,1.61,0,Net Returners,0,Net Returners,True
+167,348,-3039.38,0,Net Returners,0,Net Returners,True
+630,4,511653.78,2,Champions,2,Champions,True
+681,11,46172.87,2,Champions,2,Champions,True
+641,6,86085.23,2,Champions,2,Champions,True
+263,1,-41.09,0,Net Returners,0,Net Returners,True
+374,14,-0.51,0,Net Returners,0,Net Returners,True
+605,71,-64.18,0,Net Returners,0,Net Returners,True
+148,20,-653.17,0,Net Returners,0,Net Returners,True
+445,214,-5193.27,0,Net Returners,0,Net Returners,True
+643,7,6.77,3,Lost,3,Lost,True
+589,276,-679.85,0,Net Returners,0,Net Returners,True
+208,20,-204.27,0,Net Returners,0,Net Returners,True
+87,1,24432.9,1,Potential Loyalists,1,Potential Loyalists,True
+72,376,4.05,2,Champions,2,Champions,True
+523,1,-172.73,0,Net Returners,0,Net Returners,True
+429,21,331.1,2,Champions,2,Champions,True
+85,14,-26.24,0,Net Returners,0,Net Returners,True
+373,297,12.23,2,Champions,2,Champions,True
+268,2,-17.53,0,Net Returners,0,Net Returners,True
+702,2,9.38,3,Lost,3,Lost,True
+237,147,129.77,2,Champions,2,Champions,True
+302,42,15.31,1,Potential Loyalists,1,Potential Loyalists,True
+713,31,-0.46,0,Net Returners,0,Net Returners,True
+540,4,5077.91,3,Lost,3,Lost,True
+306,1,32727.92,1,Potential Loyalists,1,Potential Loyalists,True
+605,65,-190.56,0,Net Returners,0,Net Returners,True
+732,17,-504.85,0,Net Returners,0,Net Returners,True
+144,343,-850.95,0,Net Returners,0,Net Returners,True
+295,1,358578.72,2,Champions,2,Champions,True
+399,13,152188.83,2,Champions,2,Champions,True
+128,1,-59.25,0,Net Returners,0,Net Returners,True
+488,5,288200.68,2,Champions,2,Champions,True
+538,25,-99.86,0,Net Returners,0,Net Returners,True
+14,10,7.34,1,Potential Loyalists,1,Potential Loyalists,True
+652,6,5.79,3,Lost,3,Lost,True
+373,51,83470.09,2,Champions,2,Champions,True
+684,228,-4384.57,0,Net Returners,0,Net Returners,True
+128,313,-7.92,0,Net Returners,0,Net Returners,True
+715,16,67.68,3,Lost,3,Lost,True
+365,172,-2446.25,0,Net Returners,0,Net Returners,True
+548,122,-51.76,0,Net Returners,0,Net Returners,True
+215,6,2.28,0,Net Returners,0,Net Returners,True
+556,7,38688.59,2,Champions,2,Champions,True
+533,37,2589.58,2,Champions,2,Champions,True
+158,1,12009.18,1,Potential Loyalists,1,Potential Loyalists,True
+685,126,2596.03,2,Champions,2,Champions,True
+513,10,778.85,3,Lost,3,Lost,True
+401,8,19159.09,2,Champions,2,Champions,True
+615,5,430.51,3,Lost,3,Lost,True
+52,42,1464.06,2,Champions,2,Champions,True
+50,55,-11.16,0,Net Returners,0,Net Returners,True
+73,318,-248.56,0,Net Returners,0,Net Returners,True
+324,205,2343.06,2,Champions,2,Champions,True
+725,125,-258.92,0,Net Returners,0,Net Returners,True
+598,333,92384.88,2,Champions,2,Champions,True
+132,3,62.71,1,Potential Loyalists,1,Potential Loyalists,True
+0,1,0.0,0,Net Returners,0,Net Returners,True
+1,1,0.01,0,Net Returners,0,Net Returners,True
+1,1,-0.01,0,Net Returners,0,Net Returners,True
+739,398,570380.61,2,Champions,2,Champions,True
+2000,1,50.0,3,Lost,3,Lost,True
+5,1000,1000000.0,2,Champions,2,Champions,True
+300,1,-25111.09,0,Net Returners,0,Net Returners,True
+60,4,1200.0,1,Potential Loyalists,1,Potential Loyalists,True

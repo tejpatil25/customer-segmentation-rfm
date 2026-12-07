@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Segmentation App</title>
+<style>
+/* Customer segmentation app: styles */
+/*__FONTS__*/
+:root{color-scheme:light;--bg:#fff;--ink:#1b2a3a;--muted:#5b6875;--rule:#dde2e7;--soft:#f2f5f7;--focus:#0a8a76;
+--s0:#0a8a76;--s1:#e0a00c;--s2:#7056c4;--s3:#cf3f2e;--t0:#08705f;--t1:#8a6100;--t2:#5d45b3;--t3:#b23322}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums lining-nums}
+h1,h2,h3{font-family:Bitter,Georgia,serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:10px}h3{font-size:21px;font-weight:600}
+p{margin:0 0 12px;max-width:68ch}.muted{color:var(--muted)}.small{font-size:14px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.band{padding:clamp(36px,5vw,72px) 0;border-top:1px solid var(--rule)}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:4px}
+.fig{position:relative}.fig>svg,.fig>canvas{position:absolute;inset:0;width:100%;height:100%}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--muted);font-size:13.5px;padding:8px 10px;border-bottom:1.5px solid var(--ink);white-space:nowrap}
+td{padding:9px 10px;border-bottom:1px solid var(--rule)}td.n,th.n{text-align:right;white-space:nowrap}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:8px;vertical-align:0}
+#tip{position:fixed;pointer-events:none;z-index:20;background:var(--ink);color:#fff;font-size:13.5px;line-height:1.4;padding:8px 11px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .12s}
+#tip b{font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:11.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:11em;margin-inline-start:-11.5em;color:var(--muted)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body id="top">
+<div id="tip" role="tooltip"></div>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:58px;flex-wrap:wrap}
+.brand{font-family:Bitter,Georgia,serif;font-weight:700;font-size:17px;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+.brand svg{flex:none}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:10px 10px;border-radius:6px}
+.nav a:hover{background:var(--soft)}
+@media(max-width:760px){.nav{width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:6px}.nav a{flex:none}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M7 3h15v20H7L2 18V8z" fill="none" stroke="#1b2a3a" stroke-width="2" stroke-linejoin="round"/><circle cx="8" cy="13" r="2.2" fill="#0a8a76"/></svg>Customer segments, Online Retail II</a>
+  <nav class="nav" aria-label="Sections"><a href="#segments">Segments</a><a href="#lookup">Find a customer</a><a href="#calc">Calculator</a><a href="#method">How it was made</a></nav>
+</div></header>
+
+<style>
+.hero{padding:clamp(28px,4vw,52px) 0 28px}
+.hero h1{font-size:clamp(32px,4.6vw,52px);max-width:20ch;margin-bottom:14px}
+.hero .lede{font-size:18px;color:var(--muted);max-width:62ch}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:26px 0 22px;border-top:1.5px solid var(--ink)}
+.figs div{padding:12px 16px 4px 0}
+.figs b{display:block;font-family:Bitter,Georgia,serif;font-size:clamp(24px,2.6vw,32px);font-weight:700;line-height:1.1}
+.figs span{font-size:14px;color:var(--muted)}
+@media(max-width:700px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1.5px solid var(--rule);border-radius:999px;background:#fff;cursor:pointer;font-size:15px;font-weight:500}
+.chip[aria-pressed=false]{opacity:.45;text-decoration:line-through}
+.chip:hover{border-color:var(--ink)}
+.chip.reset{font-weight:500;color:var(--muted)}
+#field{height:clamp(380px,56vh,600px);border:1px solid var(--rule);border-radius:10px;background:#fff;cursor:crosshair}
+.axisnote{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;color:var(--muted);margin-top:8px}
+</style>
+<section class="hero"><div class="wrap">
+  <h1 id="headline">A quarter of the customers bring in most of the money</h1>
+  <p class="lede">K-Means grouped every customer of a UK online gift wholesaler by how recently, how often and how much they bought between 1 December 2009 and 9 December 2011. Each dot below is one real customer. Hover for details, click to open their tag.</p>
+  <div class="figs" id="figs"></div>
+  <div class="chips" id="chips" role="group" aria-label="Show or hide segments"></div>
+  <div class="fig" id="field"><canvas id="fieldCanvas" aria-label="Scatter plot of every clustered customer: days since last purchase against net spend, coloured by segment" role="img"></canvas></div>
+  <div class="axisnote"><span>Across: days since last purchase (snapshot 10 Dec 2011)</span><span>Up: net spend after returns, log scale in both directions</span></div>
+</div></section>
+
+<style>
+.share{margin:18px 0 30px}
+.share .row{display:grid;grid-template-columns:130px minmax(0,1fr);gap:14px;align-items:center;margin-bottom:10px}
+.share .lab{font-weight:600;font-size:15px}
+.bar{display:flex;height:42px;border-radius:6px;overflow:hidden;gap:2px;background:#fff}
+.bar div{display:flex;align-items:center;padding:0 10px;color:#fff;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;cursor:default}
+.bar div.dark{color:var(--ink)}
+.note{font-size:14px;color:var(--muted)}
+#profileTable tr{cursor:pointer}#profileTable tbody tr:hover{background:var(--soft)}
+#profileTable tr.on{background:var(--soft)}
+.segs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:40px}
+.seg{padding:22px 0;border-top:1px solid var(--rule)}
+.seg h3{display:flex;align-items:center;margin-bottom:6px}
+.seg .meta{font-size:14.5px;color:var(--muted);margin-bottom:10px}
+.seg dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 12px}
+.seg dt{font-size:13.5px;color:var(--muted)}.seg dd{margin:0;font-weight:600;font-size:18px}
+.seg .act{background:var(--soft);border-radius:8px;padding:12px 14px;font-size:15px}
+.seg .act strong{display:block;margin-bottom:2px}
+@media(max-width:820px){.segs{grid-template-columns:1fr}.share .row{grid-template-columns:1fr;gap:4px}}
+.boxes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:14px}
+.boxes .fig{height:230px}
+.boxes h4{margin:0 0 4px;font-size:15px;font-weight:600}
+@media(max-width:820px){.boxes{grid-template-columns:1fr}}
+</style>
+<section class="band" id="segments"><div class="wrap">
+  <h2>Four kinds of buyer</h2>
+  <p class="muted">The model never saw the names. They come from each cluster's medians: the most frequent buyers are Champions, the longest gone are Lost, and the cluster whose returns cancel its purchases is Net Returners.</p>
+  <div class="share" id="share"></div>
+  <div class="scroll"><table id="profileTable" class="stack"><thead><tr><th>Segment</th><th class="n">Customers</th><th class="n">Share of customers</th><th class="n">Share of net revenue</th><th class="n">Avg days since last order</th><th class="n">Avg orders</th><th class="n">Avg net spend</th><th class="n">Median net spend</th></tr></thead><tbody></tbody></table></div>
+  <p class="note" style="margin-top:8px">Click a row to light that segment up in the chart above. Averages are pulled up by a few very large customers, so medians are shown too.</p>
+  <div class="segs" id="segCards"></div>
+  <h3 style="margin-top:34px">What separates them</h3>
+  <p class="muted small">Box = middle half of customers, dark line = median, solid whisker = furthest customer within 1.5 box-widths, dotted line = the full range. Nothing was trimmed. Hover a row for its numbers.</p>
+  <div class="boxes" id="boxes"></div>
+</div></section>
+
+<style>
+.look{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);gap:40px;align-items:start}
+form.find{display:flex;gap:10px;margin:14px 0 12px}
+.find input{flex:1;font-size:18px;min-height:48px;padding:0 14px;border:1.5px solid var(--ink);border-radius:8px}
+.btn{min-height:48px;padding:0 20px;border-radius:8px;border:1.5px solid var(--ink);background:var(--ink);color:#fff;font-weight:600;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--ink)}
+.examples{display:flex;flex-wrap:wrap;gap:8px}
+.examples button{min-height:44px;padding:0 12px;border:1px solid var(--rule);border-radius:6px;background:#fff;cursor:pointer;font-size:14.5px}
+.examples button:hover{border-color:var(--ink)}
+.tag{background:var(--ink);padding:1.5px;border-radius:4px 14px 14px 4px;clip-path:polygon(30px 0,100% 0,100% 100%,30px 100%,0 calc(100% - 30px),0 30px)}
+.tag>.in{position:relative;background:#fff;border-radius:3px 13px 13px 3px;padding:26px 26px 22px 70px;min-height:280px;clip-path:polygon(29.4px 0,100% 0,100% 100%,29.4px 100%,0 calc(100% - 29.4px),0 29.4px)}
+.tag>.in::before{content:"";position:absolute;left:16px;top:50%;width:20px;height:20px;margin-top:-10px;border-radius:50%;border:1.5px solid var(--ink);background:var(--soft)}
+.tag>.in::after{content:"";position:absolute;left:48px;top:14px;bottom:14px;border-left:1.5px dashed var(--rule)}
+.tag .no{font-family:Bitter,Georgia,serif;font-size:clamp(30px,4vw,44px);font-weight:700;line-height:1}
+.tag .where{color:var(--muted);margin:6px 0 14px}
+.pill{display:inline-block;padding:5px 12px;border-radius:999px;color:#fff;font-weight:600;font-size:15px}
+.tag dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 18px;margin:18px 0 14px}
+.tag dt{font-size:13.5px;color:var(--muted)}.tag dd{margin:0;font-weight:600;font-size:18px}
+.tag .why{font-size:15px;border-top:1px dashed var(--rule);padding-top:12px;margin:0}
+.tag.empty>.in{display:grid;place-items:center;color:var(--muted);text-align:center}
+.tagin{animation:tagin .35s ease-out}
+@keyframes tagin{from{transform:translateY(-8px) rotate(-1.2deg);opacity:0}to{transform:none;opacity:1}}
+@media(max-width:820px){.look{grid-template-columns:1fr}.tag dl{grid-template-columns:repeat(2,minmax(0,1fr))}.tag>.in{padding-left:62px}}
+</style>
+<section class="band" id="lookup"><div class="wrap look">
+  <div>
+    <h2>Find a customer</h2>
+    <p class="muted">Type any CustomerID from the data. You get its segment and its R, F and M values. If a customer wasn't clustered, the tag says why.</p>
+    <form class="find" id="findForm" autocomplete="off"><label for="findId" class="sr" style="position:absolute;left:-9999px">Customer ID</label><input id="findId" inputmode="numeric" placeholder="e.g. 12346" aria-describedby="findMsg"><button class="btn" type="submit">Find</button></form>
+    <p class="small muted" id="findMsg">Try one of these:</p>
+    <div class="examples" id="examples"></div>
+  </div>
+  <div id="tagBox" aria-live="polite"><div class="tag empty"><div class="in"><p>Pick a customer to print their tag here.</p></div></div></div>
+</div></section>
+
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:44px;align-items:start}
+.inp{margin-bottom:18px}
+.inp label{display:flex;justify-content:space-between;gap:10px;font-weight:600;margin-bottom:6px}
+.inp label span{font-weight:400;color:var(--muted);font-size:14px}
+.inp .pair{display:grid;grid-template-columns:minmax(0,1fr) 130px;gap:12px;align-items:center}
+.inp input[type=number]{font-size:16px;min-height:44px;padding:0 10px;border:1.5px solid var(--rule);border-radius:6px;text-align:right;width:100%}
+.inp input[type=range]{width:100%;accent-color:var(--ink);min-height:44px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.presets button{min-height:44px;padding:0 12px;border:1px solid var(--rule);border-radius:6px;background:#fff;cursor:pointer;font-size:14.5px}
+.presets button:hover{border-color:var(--ink)}
+.result{border-top:1.5px solid var(--ink);padding-top:14px}
+.result .big{font-family:Bitter,Georgia,serif;font-size:clamp(34px,4.4vw,50px);font-weight:700;line-height:1.05;margin:4px 0 6px}
+.dist .row{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;font-size:14.5px;margin:6px 0}
+.dist .track{height:14px;background:var(--soft);border-radius:4px;overflow:hidden}
+.dist .track div{height:100%;border-radius:4px;transition:width .25s}
+.dist .row.win{font-weight:700}
+#pipe td,#pipe th{padding:7px 8px}
+@media(max-width:860px){.calc{grid-template-columns:1fr}}
+</style>
+<section class="band" id="calc"><div class="wrap">
+  <h2>Which segment would a customer fall into?</h2>
+  <p class="muted">Enter Recency, Frequency and Monetary. The page applies the same steps as the Python model: log1p on Frequency, signed log on Monetary, the saved scaler's mean and scale, then the nearest of the four saved K-Means centroids.</p>
+  <div class="calc">
+    <div>
+      <div class="inp"><label for="inR">Recency <span>days since last purchase</span></label><div class="pair"><input type="range" id="rgR" min="1" max="739" step="1"><input type="number" id="inR" min="0" step="1"></div></div>
+      <div class="inp"><label for="inF">Frequency <span>number of purchase invoices</span></label><div class="pair"><input type="range" id="rgF" min="0" max="5.99" step="0.01"><input type="number" id="inF" min="1" step="1"></div></div>
+      <div class="inp"><label for="inM">Monetary <span>net spend in £, after returns</span></label><div class="pair"><input type="range" id="rgM" min="-10" max="13.3" step="0.01"><input type="number" id="inM" step="0.01"></div></div>
+      <p class="small muted" style="margin-bottom:6px">Start from a segment's median customer:</p>
+      <div class="presets" id="presets"></div>
+      <p class="small muted" id="rangeNote" style="margin-top:12px"></p>
+    </div>
+    <div class="result" aria-live="polite">
+      <div class="small muted">Nearest centroid</div>
+      <div class="big" id="calcSeg">-</div>
+      <p id="calcWhy" class="small"></p>
+      <div class="dist" id="dist"></div>
+      <div class="scroll" style="margin-top:16px"><table id="pipe"><thead><tr><th>Step</th><th class="n">Recency</th><th class="n">Frequency</th><th class="n">Monetary</th></tr></thead><tbody></tbody></table></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}
+#monthly{height:340px;margin-top:10px}
+.kfig{height:210px}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.check{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;border:1.5px solid var(--s0);border-radius:10px;padding:14px 18px;margin:8px 0 26px}
+.check b{font-family:Bitter,Georgia,serif;font-size:26px;white-space:nowrap;flex:none}.check span{flex:1 1 280px}
+.choices{columns:2 360px;column-gap:44px;padding-left:18px}
+.choices li{break-inside:avoid;margin-bottom:10px}
+#cross td.n{font-weight:600}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band" id="method"><div class="wrap">
+  <h2>How the numbers were made</h2>
+  <p class="muted">The file has 1,067,371 rows. I only deleted the 34,335 exact duplicates. Returns stay in and lower a customer's net spend, and rows without a CustomerID still count in the sales history.</p>
+  <div class="check" id="selfCheck"></div>
+
+  <h3>Sales by month, every unique row</h3>
+  <div class="fig" id="monthly"><svg id="monthlySvg" role="img" aria-label="Monthly gross sales, returns and net revenue"></svg></div>
+  <div class="legend"><span><i style="background:#2f4858"></i>Gross sales</span><span><i style="background:#a06c88"></i>Returns and adjustments</span><span><i style="background:#1b2a3a;height:3px;vertical-align:3px"></i>Net revenue</span><span><i style="background:repeating-linear-gradient(45deg,#b4bdc6 0 3px,#fff 3px 6px)"></i>December 2011 covers 1 to 9 Dec only</span></div>
+
+  <div class="two" style="margin-top:40px">
+    <div><h3>Choosing k</h3><p class="small muted">K-Means fitted on all clustered customers for k = 2 to 10. k = 4 has the best silhouette and sits at the bend of the elbow. Runner-up: k = 2.</p>
+      <div class="fig kfig"><svg id="kSil" role="img" aria-label="Silhouette by k"></svg></div>
+      <div class="fig kfig" style="margin-top:14px"><svg id="kIn" role="img" aria-label="Inertia by k"></svg></div></div>
+    <div><h3>K-Means against quintile scoring</h3><p class="small muted">Rows: K-Means segment. Columns: classic rule-based segment from 1 to 5 quintile scores. Both give the same name to <span id="agree"></span> customers.</p>
+      <div class="scroll"><table id="cross"></table></div>
+      <p class="small muted" style="margin-top:10px">Lost and Champions line up well. Potential Loyalists spread out because quintile cut-offs fall at fixed percentages. Quintiles can't see Net Returners at all: an M score of 1 looks the same at −£10,000 and +£50.</p></div>
+  </div>
+
+  <h3 style="margin-top:40px">Where every raw row went</h3>
+  <div class="scroll"><table id="recon" class="stack"><thead><tr><th>Category</th><th class="n">Rows</th><th class="n">With CustomerID</th><th class="n">No CustomerID</th><th class="n">Net value (£)</th><th>Used for</th></tr></thead><tbody></tbody></table></div>
+
+  <h3 style="margin-top:40px">Decisions</h3>
+  <ul class="choices">
+    <li>Cancellations, zero prices, blank descriptions, missing IDs and non-product codes are flagged in their own columns instead of being deleted.</li>
+    <li>Monetary is net: what a customer paid minus what they returned. A big order that was sent back doesn't make someone a top customer.</li>
+    <li>Monetary uses a signed log, sign(x) * log(1 + |x|), because some net values are negative.</li>
+    <li>The snapshot date is 10 Dec 2011, the day after the last invoice.</li>
+    <li>December 2011 only has data up to the 9th, so it is marked as a partial month.</li>
+    <li>Large customers were kept. The 12 customers above £100k end up inside Champions.</li>
+    <li>29 StockCodes are postage, fees, vouchers or adjustments. They count in revenue but not in the product ranking.</li>
+    <li>K-Means uses k = 4 with random_state 42 and n_init 10, so it gives the same clusters every run.</li>
+  </ul>
+</div></section>
+
+<style>
+footer{border-top:1.5px solid var(--ink);padding:26px 0 40px;font-size:14.5px;color:var(--muted)}
+footer p{max-width:none}
+</style>
+<footer><div class="wrap">
+  <p><strong style="color:var(--ink)">Customer Segmentation Analysis</strong> by Tejal Patil, B.Tech Artificial Intelligence and Data Science.</p>
+  <p>Data: Online Retail II, UCI Machine Learning Repository (Daqing Chen, 2019). Model: scikit-learn K-Means. The scaler and centroids were exported from Python, so the page works offline.</p>
+</div></footer>
+
+<script>
+{
+const D = /*__DATA__*/null;
+const SEG = ["Champions","Potential Loyalists","Lost","Net Returners"];
+const COL = ["#0a8a76","#e0a00c","#7056c4","#cf3f2e"];
+const INKC = ["#08705f","#8a6100","#5d45b3","#b23322"];
+const RULES = ["Champions","Loyal","Potential Loyalists","At Risk","Lost"];
+const ACTION = {
+  "Champions":["Early-access trade preview","Show the Christmas range in August, before the September to November rush, with volume-tier pricing and a named contact for the top 59 accounts."],
+  "Potential Loyalists":["Third-order nudge","30 days after each order, send a reorder reminder with their usual items and free delivery over £300, the typical order size."],
+  "Lost":["One low-cost win-back","One email with what's new in the categories they bought and a single comeback discount. Stop sending after 60 days without a reply."],
+  "Net Returners":["Review before promoting","Leave them out of promotions. Check why they return (damage, wrong items, overstock) and require approval for their next large order."]};
+const WHO = {
+  "Champions":"Bought recently, often and a lot. A little over a quarter of customers, most of the revenue.",
+  "Potential Loyalists":"Active in the last few months but only a few orders so far. The biggest group and the best growth bet.",
+  "Lost":"Last order more than a year ago, usually their only one.",
+  "Net Returners":"Returned as much as they bought, so their net value is £0 or less."};
+const tip = document.getElementById("tip");
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nf = new Intl.NumberFormat("en-GB");
+const int = v => nf.format(Math.round(v));
+const money = v => { const a = Math.abs(v), s = v < 0 ? "−" : ""; return a >= 1e6 ? `${s}£${(a/1e6).toFixed(2)}M` : a >= 1e4 ? `${s}£${int(a)}` : `${s}£${a.toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2})}`; };
+const short = v => { const a = Math.abs(v), s = v < 0 ? "−" : ""; return a >= 1e6 ? `${s}£${+(a/1e6).toFixed(1)}M` : a >= 1e3 ? `${s}£${+(a/1e3).toFixed(0)}k` : `${s}£${Math.round(a)}`; };
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const day = d => `${d%100} ${MONTHS[Math.floor(d/100)%100-1]} ${Math.floor(d/10000)}`;
+const slog = m => Math.sign(m) * Math.log1p(Math.abs(m));
+function showTip(html, x, y){ tip.innerHTML = html; tip.style.opacity = 1; const w = tip.offsetWidth, h = tip.offsetHeight; tip.style.left = Math.min(innerWidth - w - 8, x + 14) + "px"; tip.style.top = (y - h - 12 < 8 ? y + 16 : y - h - 12) + "px"; }
+function hideTip(){ tip.style.opacity = 0; }
+
+/* ---- the model, exactly as exported from Python ---- */
+const MEAN = D.model.mean, SCALE = D.model.scale, CENT = D.model.centroids, CSEG = D.model.segmentOfCluster;
+function features(r, f, m){ return [r, Math.log1p(f), slog(m)]; }
+function predict(r, f, m){
+  const x = features(r, f, m), z = x.map((v, i) => (v - MEAN[i]) / SCALE[i]);
+  let best = 0, bd = Infinity;
+  const dist = CENT.map((c, k) => { const d2 = c.reduce((s, ci, i) => s + (z[i] - ci) ** 2, 0); if (d2 < bd) { bd = d2; best = k; } return Math.sqrt(d2); });
+  return { cluster: best, segment: CSEG[best], x, z, dist };
+}
+
+/* ---- customers: every clustered customer, labelled here in the browser ---- */
+const C = D.cust, N = C.id.length;
+const seg = new Int8Array(N), byId = new Map(), noneById = new Map();
+for (let i = 0; i < N; i++) { seg[i] = SEG.indexOf(predict(C.r[i], C.f[i], C.m[i]).segment); byId.set(C.id[i], i); }
+D.none.id.forEach((id, j) => noneById.set(id, j));
+let matched = 0; for (let i = 0; i < N; i++) if (CSEG[+D.pyClusters[i]] === SEG[seg[i]]) matched++;
+const counts = SEG.map((_, s) => seg.reduce((a, v) => a + (v === s), 0));
+const prof = Object.fromEntries(D.profile.map(p => [p.segment, p]));
+const ids = [...C.id, ...D.none.id]; const minId = Math.min(...ids), maxId = Math.max(...ids);
+
+/* ---- hero ---- */
+const ch = prof["Champions"];
+$("headline").textContent = `${int(ch.customers)} Champions bring in ${Math.round(ch.revenue_share_pct)}% of net revenue`;
+$("figs").innerHTML = [[int(N), "customers clustered"], [short(D.facts.clusteredNet), "their net spend after returns"], [D.model.silhouette.toFixed(3), `silhouette with k = ${D.model.k}`], [int(D.facts.notClustered), "IDs with no purchase, not clustered"]]
+  .map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
+const visible = [true, true, true, true]; let focusSeg = -1, picked = -1;
+$("chips").innerHTML = SEG.map((s, k) => `<button class="chip" aria-pressed="true" data-k="${k}"><span class="dot" style="background:${COL[k]}"></span>${s} ${int(counts[k])}</button>`).join("") + `<button class="chip reset" id="resetChips">Show all</button>`;
+$("chips").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; if (b.id === "resetChips") { visible.fill(true); focusSeg = -1; markRows(); } else { const k = +b.dataset.k; visible[k] = !visible[k]; } syncChips(); drawField(); });
+function syncChips(){ document.querySelectorAll("#chips .chip[data-k]").forEach(b => b.setAttribute("aria-pressed", visible[+b.dataset.k])); }
+
+const cv = $("fieldCanvas"), ctx = cv.getContext("2d"); let W = 0, H = 0, px = new Float32Array(N), py = new Float32Array(N), anim = 1;
+const PAD = { l: 64, r: 16, t: 16, b: 34 }, YMIN = -10.4, YMAX = 13.6, XMAX = 745;
+const xs = r => PAD.l + r / XMAX * (W - PAD.l - PAD.r);
+const ys = v => H - PAD.b - (v - YMIN) / (YMAX - YMIN) * (H - PAD.t - PAD.b);
+function layout(){ const r = cv.getBoundingClientRect(), dpr = devicePixelRatio || 1; W = r.width; H = r.height; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); for (let i = 0; i < N; i++) { px[i] = xs(C.r[i]); py[i] = ys(slog(C.m[i])); } }
+function drawField(){
+  ctx.clearRect(0, 0, W, H); ctx.font = "12.5px 'DM Sans', sans-serif"; ctx.textBaseline = "middle";
+  const yt = [-10000, -1000, -100, 0, 100, 1000, 10000, 100000];
+  for (const t of yt) { const y = ys(slog(t)); ctx.strokeStyle = t === 0 ? "#1b2a3a" : "#edf0f2"; ctx.lineWidth = t === 0 ? 1 : 1; ctx.beginPath(); ctx.moveTo(PAD.l, y); ctx.lineTo(W - PAD.r, y); ctx.stroke(); ctx.fillStyle = "#5b6875"; ctx.textAlign = "right"; ctx.fillText(t === 0 ? "£0" : short(t), PAD.l - 8, y); }
+  ctx.textAlign = "center"; ctx.textBaseline = "top";
+  for (let d = 0; d <= 700; d += (W < 520 ? 200 : 100)) { const x = xs(d); ctx.strokeStyle = "#edf0f2"; ctx.beginPath(); ctx.moveTo(x, PAD.t); ctx.lineTo(x, H - PAD.b); ctx.stroke(); ctx.fillStyle = "#5b6875"; ctx.fillText(d === 0 ? "0 days" : d, x, H - PAD.b + 8); }
+  const cx = SEG.map((_, k) => xs(prof[SEG[k]].median_recency)), cy = SEG.map((_, k) => ys(slog(prof[SEG[k]].median_monetary)));
+  const e = 1 - (1 - anim) ** 3;
+  for (let pass = 0; pass < 2; pass++) for (let i = 0; i < N; i++) {
+    const k = seg[i]; if (!visible[k]) continue; const dim = focusSeg >= 0 && focusSeg !== k; if ((pass === 0) !== dim) continue;
+    ctx.globalAlpha = dim ? 0.1 : 0.72; ctx.fillStyle = COL[k];
+    const x = cx[k] + (px[i] - cx[k]) * e, y = cy[k] + (py[i] - cy[k]) * e;
+    ctx.beginPath(); ctx.arc(x, y, 2.6, 0, 6.2832); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+  if (picked >= 0) { ctx.strokeStyle = "#1b2a3a"; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(px[picked], py[picked], 9, 0, 6.2832); ctx.stroke(); ctx.lineWidth = 1; ctx.fillStyle = "#1b2a3a"; ctx.textAlign = px[picked] > W - 140 ? "right" : "left"; ctx.textBaseline = "middle"; ctx.font = "600 13px 'DM Sans', sans-serif"; ctx.fillText(`Customer ${C.id[picked]}`, px[picked] + (px[picked] > W - 140 ? -14 : 14), py[picked] - 14); }
+}
+function nearest(mx, my){ let best = -1, bd = 81; for (let i = 0; i < N; i++) { if (!visible[seg[i]]) continue; const d = (px[i] - mx) ** 2 + (py[i] - my) ** 2; if (d < bd) { bd = d; best = i; } } return best; }
+cv.addEventListener("mousemove", e => { const r = cv.getBoundingClientRect(), i = nearest(e.clientX - r.left, e.clientY - r.top); if (i < 0) return hideTip(); showTip(`<b>Customer ${C.id[i]}</b>, ${esc(SEG[seg[i]])}<br>${int(C.r[i])} days since last order<br>${int(C.f[i])} order${C.f[i] > 1 ? "s" : ""}, net ${money(C.m[i])}<br><span style="opacity:.75">Click to open the tag</span>`, e.clientX, e.clientY); });
+cv.addEventListener("mouseleave", hideTip);
+cv.addEventListener("click", e => { const r = cv.getBoundingClientRect(), i = nearest(e.clientX - r.left, e.clientY - r.top); if (i >= 0) { $("findId").value = C.id[i]; lookup(String(C.id[i]), true); $("lookup").scrollIntoView(); } });
+const fieldRO = new ResizeObserver(() => { layout(); drawField(); }); fieldRO.observe($("field"));
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) { anim = 0; const t0 = performance.now(); const step = t => { anim = Math.min(1, (t - t0) / 1100); drawField(); if (anim < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); }
+
+/* ---- segments ---- */
+const totalCust = N;
+const shareRow = (label, vals, fmt) => `<div class="row"><div class="lab">${label}</div><div class="bar">${vals.map(([k, v]) => v > 0 ? `<div style="width:${v}%;background:${COL[k]}" class="${k === 1 ? "dark" : ""}" data-tip="${esc(SEG[k])}: ${fmt(k)}">${v >= 7 ? Math.round(v) + "%" : ""}</div>` : "").join("")}</div></div>`;
+const revPos = SEG.map((s, k) => [k, Math.max(0, prof[s].revenue_share_pct)]); const posSum = revPos.reduce((a, [, v]) => a + v, 0);
+$("share").innerHTML = shareRow("Customers", SEG.map((s, k) => [k, prof[s].customer_share_pct]), k => `${int(prof[SEG[k]].customers)} customers (${prof[SEG[k]].customer_share_pct.toFixed(1)}%)`)
+  + shareRow("Net revenue", revPos.map(([k, v]) => [k, v / posSum * 100]), k => `${money(prof[SEG[k]].net_revenue)} (${prof[SEG[k]].revenue_share_pct.toFixed(1)}%)`)
+  + `<p class="note">Net Returners sit below zero on revenue (${money(prof["Net Returners"].net_revenue)}, ${prof["Net Returners"].revenue_share_pct.toFixed(1)}%), so the revenue bar shows the three positive segments. Total net revenue from clustered customers: ${money(D.facts.clusteredNet)}.</p>`;
+$("share").addEventListener("mousemove", e => { const t = e.target.closest("[data-tip]"); t ? showTip(t.dataset.tip, e.clientX, e.clientY) : hideTip(); });
+$("share").addEventListener("mouseleave", hideTip);
+$("profileTable").tBodies[0].innerHTML = SEG.map((s, k) => { const p = prof[s]; return `<tr data-k="${k}"><td><span class="dot" style="background:${COL[k]}"></span><strong>${s}</strong></td><td class="n">${int(p.customers)}</td><td class="n">${p.customer_share_pct.toFixed(1)}%</td><td class="n">${p.revenue_share_pct.toFixed(1)}%</td><td class="n">${p.avg_recency.toFixed(0)}</td><td class="n">${p.avg_frequency.toFixed(1)}</td><td class="n">${money(p.avg_monetary)}</td><td class="n">${money(p.median_monetary)}</td></tr>`; }).join("");
+function markRows(){ document.querySelectorAll("#profileTable tbody tr").forEach(tr => tr.classList.toggle("on", +tr.dataset.k === focusSeg)); }
+$("profileTable").addEventListener("click", e => { const tr = e.target.closest("tbody tr"); if (!tr) return; const k = +tr.dataset.k; focusSeg = focusSeg === k ? -1 : k; visible[k] = true; syncChips(); markRows(); drawField(); if (focusSeg >= 0) $("field").scrollIntoView({ block: "center" }); });
+const ruleShare = (s) => { const r = D.cross.rows.indexOf(s), row = D.cross.v[r], tot = row.reduce((a, b) => a + b, 0), c = D.cross.cols.indexOf(s); return c >= 0 ? `${Math.round(row[c] / tot * 100)}% also get this name from quintile scoring.` : "Quintile scoring has no name for this group."; };
+$("segCards").innerHTML = SEG.map((s, k) => { const p = prof[s]; return `<article class="seg"><h3><span class="dot" style="background:${COL[k]};width:14px;height:14px"></span>${s}</h3><p class="meta">${int(p.customers)} customers, ${p.customer_share_pct.toFixed(1)}% of the base, ${p.revenue_share_pct.toFixed(1)}% of net revenue</p><p>${WHO[s]}</p><dl><div><dt>Median days since order</dt><dd>${int(p.median_recency)}</dd></div><div><dt>Median orders</dt><dd>${int(p.median_frequency)}</dd></div><div><dt>Median net spend</dt><dd>${money(p.median_monetary)}</dd></div></dl><div class="act"><strong>${ACTION[s][0]}</strong>${ACTION[s][1]}</div><p class="small muted" style="margin:10px 0 0">${ruleShare(s)}</p></article>`; }).join("");
+
+/* box plots: one svg per feature, rows = segments */
+const BOXES = [["Recency", "Days since last order", v => v, v => int(v), [0, 200, 400, 600]], ["Frequency", "Orders (log scale)", v => Math.log10(v), v => int(v), [1, 10, 100]], ["Monetary", "Net spend (signed log)", v => slog(v), v => money(v), [-1000, 0, 1000, 100000]]];
+$("boxes").innerHTML = BOXES.map(([f, t]) => `<div><h4>${t}</h4><div class="fig" ><svg id="box${f}" role="img" aria-label="${t} by segment"></svg></div></div>`).join("");
+function drawBox(f, tf, fmt, ticks){
+  const s = $("box" + f), W = s.clientWidth, H = s.clientHeight, L = W < 300 ? 92 : 118, R = 12, T = 6, B = 26;
+  const all = SEG.flatMap(x => [D.box[x][f][0], D.box[x][f][6]]).map(tf); const lo = Math.min(...all), hi = Math.max(...all);
+  const X = v => L + (tf(v) - lo) / (hi - lo) * (W - L - R), rowH = (H - T - B) / 4;
+  let h = ticks.map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${T}" y2="${H - B}" stroke="${v === 0 && f === "Monetary" ? "#1b2a3a" : "#edf0f2"}"/><text x="${X(v)}" y="${H - 8}" font-size="12" fill="#5b6875" text-anchor="middle">${f === "Monetary" ? short(v) : int(v)}</text>`).join("");
+  SEG.forEach((x, k) => { const b = D.box[x][f], y = T + rowH * k + rowH / 2, bh = Math.min(22, rowH * 0.55);
+    h += `<text x="${L - 10}" y="${y + 4}" font-size="12.5" text-anchor="end" fill="#1b2a3a">${x}</text>`
+      + `<line x1="${X(b[0])}" x2="${X(b[6])}" y1="${y}" y2="${y}" stroke="${COL[k]}" stroke-dasharray="1 4" stroke-linecap="round" stroke-width="2"/>`
+      + `<line x1="${X(b[1])}" x2="${X(b[5])}" y1="${y}" y2="${y}" stroke="#1b2a3a" stroke-width="1.3"/>`
+      + `<rect x="${X(b[2])}" y="${y - bh / 2}" width="${Math.max(2, X(b[4]) - X(b[2]))}" height="${bh}" rx="3" fill="${COL[k]}" fill-opacity=".22" stroke="${COL[k]}" stroke-width="1.6"/>`
+      + `<line x1="${X(b[3])}" x2="${X(b[3])}" y1="${y - bh / 2}" y2="${y + bh / 2}" stroke="#1b2a3a" stroke-width="2"/>`
+      + `<rect x="${L}" y="${y - rowH / 2}" width="${W - L - R}" height="${rowH}" fill="transparent" data-tip="<b>${x}</b><br>min ${fmt(b[0])}, max ${fmt(b[6])}<br>middle half ${fmt(b[2])} to ${fmt(b[4])}<br>median ${fmt(b[3])}, mean ${fmt(b[7])}"/>`; });
+  s.innerHTML = h;
+}
+BOXES.forEach(([f, , tf, fmt, ticks]) => { const s = $("box" + f); s.parentNode.style.height = "230px"; const ro = new ResizeObserver(() => drawBox(f, tf, fmt, ticks)); ro.observe(s.parentNode); });
+$("boxes").addEventListener("mousemove", e => { const t = e.target.closest("[data-tip]"); t ? showTip(t.dataset.tip, e.clientX, e.clientY) : hideTip(); });
+$("boxes").addEventListener("mouseleave", hideTip);
+
+/* ---- lookup ---- */
+const EX = [["14533", "a typical Champion"], ["18102", "biggest spender"], ["12492", "Potential Loyalist"], ["12946", "Lost"], ["12346", "Net Returner"], ["12382", "returns only"], ["99999", "not in the data"]];
+$("examples").innerHTML = EX.map(([id, l]) => `<button type="button" data-id="${id}">${id} <span class="muted">${l}</span></button>`).join("");
+$("examples").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { $("findId").value = b.dataset.id; lookup(b.dataset.id, true); } });
+$("findForm").addEventListener("submit", e => { e.preventDefault(); lookup($("findId").value, true); });
+function lookup(raw, render){
+  const clean = String(raw).trim().replace(/\.0+$/, "");
+  if (!/^\d+$/.test(clean)) { if (render) tagHTML(`<div class="tag empty tagin"><div class="in"><p>A CustomerID is a whole number such as 12346. "${esc(raw)}" isn't one.</p></div></div>`); return { status: "invalid" }; }
+  const id = +clean;
+  if (byId.has(id)) {
+    const i = byId.get(id), k = seg[i], s = SEG[k], pr = predict(C.r[i], C.f[i], C.m[i]);
+    if (render) {
+      picked = i; drawField();
+      const ret = C.g[i] - C.m[i];
+      tagHTML(`<div class="tag tagin"><div class="in"><div class="no">${id}</div><div class="where">${esc(D.countries[C.c[i]])}, last order ${day(C.d[i])}</div><span class="pill" style="background:${COL[k]};${k === 1 ? "color:#1b2a3a" : ""}">${s}</span>
+        <dl><div><dt>Recency</dt><dd>${int(C.r[i])} days</dd></div><div><dt>Frequency</dt><dd>${int(C.f[i])} order${C.f[i] > 1 ? "s" : ""}</dd></div><div><dt>Monetary (net)</dt><dd>${money(C.m[i])}</dd></div>
+        <div><dt>Gross purchases</dt><dd>${money(C.g[i])}</dd></div><div><dt>Returned or adjusted</dt><dd>${money(ret > 0.004 ? -ret : 0)}</dd></div><div><dt>Quintile score R-F-M</dt><dd>${String(C.sc[i]).split("").join("-")} <span class="muted small">${RULES[C.rs[i]]}</span></dd></div></dl>
+        <p class="why"><strong>${ACTION[s][0]}.</strong> ${ACTION[s][1]} <span class="muted">Distance to its centroid: ${pr.dist[pr.cluster].toFixed(2)}.</span></p>
+        <p style="margin:12px 0 0"><button class="btn ghost" type="button" id="showOnChart">Show on the chart</button></p></div></div>`);
+      $("showOnChart").onclick = () => { focusSeg = -1; visible[k] = true; syncChips(); markRows(); drawField(); $("field").scrollIntoView({ block: "center" }); };
+    }
+    return { status: "clustered", segment: s, cluster: pr.cluster, r: C.r[i], f: C.f[i], m: C.m[i] };
+  }
+  if (noneById.has(id)) {
+    const j = noneById.get(id), st = D.none.status[j];
+    if (render) tagHTML(`<div class="tag tagin"><div class="in"><div class="no">${id}</div><div class="where">${esc(D.countries[D.none.c[j]])}</div><span class="pill" style="background:#5b6875">Not clustered</span>
+      <dl><div><dt>Reason</dt><dd>${esc(st)}</dd></div><div><dt>Net value in window</dt><dd>${money(D.none.m[j])}</dd></div><div><dt>Purchases in window</dt><dd>0</dd></div></dl>
+      <p class="why">This customer has rows in the data but no purchase between 1 Dec 2009 and 9 Dec 2011, so there is no Recency or Frequency to cluster on. ${st.includes("returns") ? "Their rows are cancellations of earlier orders, and that value is still counted in sales." : "Their only rows have a price of £0."} ${int(D.facts.notClustered)} customers are in this group.</p></div></div>`);
+    return { status: "not clustered", reason: st };
+  }
+  if (render) tagHTML(`<div class="tag tagin"><div class="in"><div class="no">${id}</div><div class="where">Not in the data</div><span class="pill" style="background:#5b6875">No record</span><p class="why" style="margin-top:16px">No row carries this CustomerID. IDs in the file run from ${minId} to ${maxId}, and ${int(D.facts.noIdRows)} rows have no CustomerID at all, so those sales can't be traced to anyone. They still count in the sales history.</p></div></div>`);
+  return { status: "not found" };
+}
+function tagHTML(h){ $("tagBox").innerHTML = h; }
+
+/* ---- calculator ---- */
+const rg = { R: $("rgR"), F: $("rgF"), M: $("rgM") }, nb = { R: $("inR"), F: $("inF"), M: $("inM") };
+const toSlider = { R: v => v, F: v => Math.log(Math.max(v, 1)), M: v => slog(v) }, fromSlider = { R: v => Math.round(v), F: v => Math.round(Math.exp(v)), M: v => Math.round(Math.sign(v) * Math.expm1(Math.abs(v))) };
+function setCalc(r, f, m){ nb.R.value = r; nb.F.value = f; nb.M.value = m; for (const k of ["R", "F", "M"]) rg[k].value = toSlider[k](+nb[k].value); runCalc(); }
+for (const k of ["R", "F", "M"]) { rg[k].addEventListener("input", () => { nb[k].value = fromSlider[k](+rg[k].value); runCalc(); }); nb[k].addEventListener("input", () => { if (nb[k].value !== "") rg[k].value = toSlider[k](+nb[k].value); runCalc(); }); }
+function runCalc(){
+  const r = +nb.R.value, f = +nb.F.value, m = +nb.M.value;
+  if (nb.R.value === "" || nb.F.value === "" || nb.M.value === "" || r < 0 || f < 1) { $("calcSeg").textContent = "-"; $("calcWhy").textContent = "Recency must be 0 or more and Frequency at least 1."; return; }
+  const p = predict(r, f, m), k = SEG.indexOf(p.segment);
+  $("calcSeg").textContent = p.segment; $("calcSeg").style.color = INKC[k];
+  $("calcWhy").innerHTML = `${WHO[p.segment]} <strong>${ACTION[p.segment][0]}.</strong>`;
+  const mx = Math.max(...p.dist);
+  $("dist").innerHTML = `<div class="small muted" style="margin:14px 0 4px">Distance to each centroid in scaled space (shorter wins)</div>` + SEG.map((s, j) => { const c = CSEG.indexOf(s); return `<div class="row ${c === p.cluster ? "win" : ""}"><span><span class="dot" style="background:${COL[j]}"></span>${s}</span><div class="track"><div style="width:${p.dist[c] / mx * 100}%;background:${COL[j]}"></div></div><span style="text-align:right">${p.dist[c].toFixed(2)}</span></div>`; }).join("");
+  const f4 = v => v.toFixed(4);
+  $("pipe").tBodies[0].innerHTML = `<tr><td>You entered</td><td class="n">${int(r)}</td><td class="n">${int(f)}</td><td class="n">${money(m)}</td></tr>`
+    + `<tr><td>After log1p / signed log</td><td class="n">${f4(p.x[0])}</td><td class="n">${f4(p.x[1])}</td><td class="n">${f4(p.x[2])}</td></tr>`
+    + `<tr><td>Scaled (x − mean) ÷ scale</td><td class="n">${f4(p.z[0])}</td><td class="n">${f4(p.z[1])}</td><td class="n">${f4(p.z[2])}</td></tr>`;
+  const out = r > 739 || f > 398 || m < -25112 || m > 570381;
+  $("rangeNote").textContent = out ? "These values are outside what the model was trained on (Recency 1 to 739, Frequency 1 to 398, Monetary −£10,954 to £570,381), so the answer is an extrapolation." : `The model was trained on Recency 1 to 739 days, Frequency 1 to 398 orders and net spend −£10,954 to £570,381. Scaler mean: ${MEAN.map(v => v.toFixed(3)).join(", ")}.`;
+}
+$("presets").innerHTML = SEG.map((s, k) => `<button type="button" data-k="${k}"><span class="dot" style="background:${COL[k]}"></span>${s}</button>`).join("");
+$("presets").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; const p = prof[SEG[+b.dataset.k]]; setCalc(Math.round(p.median_recency), Math.round(p.median_frequency), Math.round(p.median_monetary)); });
+setCalc(60, 4, 1200);
+
+/* ---- method ---- */
+$("selfCheck").innerHTML = `<b>${int(matched)} of ${int(N)}</b><span>customers get the same segment from this page as from the Python model. The page scores every customer again from R, F and M using the saved scaler and centroids.</span>`;
+const sameNames = D.cross.rows.reduce((a, r, i) => { const c = D.cross.cols.indexOf(r); return a + (c >= 0 ? D.cross.v[i][c] : 0); }, 0);
+$("agree").textContent = `${int(sameNames)} of ${int(N)} (${Math.round(sameNames / N * 100)}%)`;
+const cmax = Math.max(...D.cross.v.flat());
+$("cross").innerHTML = `<thead><tr><th></th>${D.cross.cols.map(c => `<th class="n">${c}</th>`).join("")}</tr></thead><tbody>` + D.cross.rows.map((r, i) => `<tr><td><span class="dot" style="background:${COL[SEG.indexOf(r)]}"></span>${r}</td>${D.cross.v[i].map((v, j) => `<td class="n" style="background:rgba(47,72,88,${(v / cmax * 0.55).toFixed(3)});color:${v / cmax > 0.6 ? "#fff" : "#1b2a3a"}">${v ? int(v) : "–"}</td>`).join("")}</tr>`).join("") + `</tbody>`;
+$("recon").tBodies[0].innerHTML = D.recon.map(r => `<tr${r[0] === "TOTAL" ? ' style="font-weight:700"' : ""}><td>${esc(String(r[0]).replace(/^\d /, ""))}</td><td class="n">${int(r[1])}</td><td class="n">${int(r[2])}</td><td class="n">${int(r[3])}</td><td class="n">${int(r[4])}</td><td>${esc(r[5] || "")}</td></tr>`).join("");
+
+function drawMonthly(){
+  const s = $("monthlySvg"), W = s.clientWidth, H = s.clientHeight, L = 58, R = 10, T = 12, B = 40, M = D.monthly;
+  const hi = Math.max(...M.map(m => m[1])) * 1.06, lo = Math.min(...M.map(m => m[2])) * 1.15;
+  const Y = v => T + (hi - v) / (hi - lo) * (H - T - B), bw = (W - L - R) / M.length, X = i => L + bw * i + bw / 2;
+  let h = `<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="6" fill="#b4bdc6"/></pattern></defs>`;
+  for (const t of [-250000, 0, 500000, 1000000, 1500000]) h += `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}" stroke="${t === 0 ? "#1b2a3a" : "#edf0f2"}"/><text x="${L - 8}" y="${Y(t) + 4}" text-anchor="end" font-size="12" fill="#5b6875">${short(t)}</text>`;
+  M.forEach((m, i) => { const part = m[5]; const w = bw * 0.68;
+    h += `<rect x="${X(i) - w / 2}" y="${Y(m[1])}" width="${w}" height="${Y(0) - Y(m[1])}" rx="2" fill="${part ? "url(#hatch)" : "#2f4858"}"/><rect x="${X(i) - w / 2}" y="${Y(0) + 1}" width="${w}" height="${Y(m[2]) - Y(0)}" rx="2" fill="${part ? "url(#hatch)" : "#a06c88"}"/>`;
+    const mo = +m[0].slice(5); if (W > 560 || mo % 3 === 0 || i === 0) h += `<text x="${X(i)}" y="${H - 22}" text-anchor="middle" font-size="11.5" fill="#5b6875">${MONTHS[mo - 1]}${part ? "*" : ""}</text>`;
+    if (mo === 1 || (i === 0 && W > 560)) h += `<text x="${X(i)}" y="${H - 6}" text-anchor="middle" font-size="11.5" fill="#1b2a3a" font-weight="600">${m[0].slice(0, 4)}</text>`; });
+  h += `<polyline fill="none" stroke="#1b2a3a" stroke-width="2" points="${M.map((m, i) => `${X(i)},${Y(m[3])}`).join(" ")}"/>` + M.map((m, i) => `<circle cx="${X(i)}" cy="${Y(m[3])}" r="3.4" fill="#fff" stroke="#1b2a3a" stroke-width="1.6"/>`).join("");
+  h += M.map((m, i) => `<rect x="${L + bw * i}" y="${T}" width="${bw}" height="${H - T - B}" fill="transparent" data-tip="<b>${MONTHS[+m[0].slice(5) - 1]} ${m[0].slice(0, 4)}${m[5] ? " (1 to 9 Dec only)" : ""}</b><br>Gross ${money(m[1])}<br>Returns ${money(m[2])}<br>Net ${money(m[3])}<br>${int(m[4])} invoices"/>`).join("");
+  s.innerHTML = h;
+}
+const monthlyRO = new ResizeObserver(drawMonthly); monthlyRO.observe($("monthly"));
+$("monthly").addEventListener("mousemove", e => { const t = e.target.closest("[data-tip]"); t ? showTip(t.dataset.tip, e.clientX, e.clientY) : hideTip(); });
+$("monthly").addEventListener("mouseleave", hideTip);
+function drawK(id, col, label, fmt){
+  const s = $(id), W = s.clientWidth, H = s.clientHeight, L = 54, R = 14, T = 26, B = 28, K = D.k;
+  const vs = K.map(k => k[col]), lo = Math.min(...vs), hi = Math.max(...vs), pad = (hi - lo) * 0.12;
+  const X = k => L + (k - 2) / 8 * (W - L - R), Y = v => T + (hi + pad - v) / (hi - lo + 2 * pad) * (H - T - B);
+  let h = `<text x="0" y="14" font-size="13" font-weight="600" fill="#1b2a3a">${label}</text>`;
+  const span = hi - lo + 2 * pad, raw = span / 3, mag = 10 ** Math.floor(Math.log10(raw)), stp = [1, 2, 2.5, 5, 10].map(m => m * mag).find(m => m >= raw);
+  for (let v = Math.ceil((lo - pad) / stp) * stp; v <= hi + pad + 1e-9; v += stp) { h += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#edf0f2"/><text x="${L - 8}" y="${Y(v) + 4}" font-size="11.5" text-anchor="end" fill="#5b6875">${fmt(v)}</text>`; }
+  K.forEach(k => h += `<text x="${X(k[0])}" y="${H - 8}" font-size="12" text-anchor="middle" fill="#5b6875">${k[0]}</text>`);
+  h += `<polyline fill="none" stroke="#2f4858" stroke-width="2" points="${K.map(k => `${X(k[0])},${Y(k[col])}`).join(" ")}"/>`;
+  K.forEach(k => { const ch = k[0] === D.model.k, ru = k[0] === 2; h += `<circle cx="${X(k[0])}" cy="${Y(k[col])}" r="${ch ? 7 : 4}" fill="${ch ? "#0a8a76" : "#fff"}" stroke="${ch ? "#fff" : ru ? "#5b6875" : "#2f4858"}" stroke-width="${ch ? 2 : 1.6}"/><circle cx="${X(k[0])}" cy="${Y(k[col])}" r="16" fill="transparent" data-tip="<b>k = ${k[0]}${ch ? " (chosen)" : ru ? " (runner-up)" : ""}</b><br>silhouette ${k[2].toFixed(4)}<br>inertia ${int(k[1])}<br>smallest cluster ${int(k[3])}"/>`; });
+  s.innerHTML = h;
+}
+const kRO = new ResizeObserver(() => { drawK("kSil", 2, "Silhouette (higher is better)", v => v.toFixed(2)); drawK("kIn", 1, "Inertia (look for the bend)", v => int(v)); }); kRO.observe($("kSil").parentNode);
+document.querySelectorAll(".kfig").forEach(f => { f.addEventListener("mousemove", e => { const t = e.target.closest("[data-tip]"); t ? showTip(t.dataset.tip, e.clientX, e.clientY) : hideTip(); }); f.addEventListener("mouseleave", hideTip); });
+
+/* hooks for the automated test */
+window.segmentApp = { predict, lookup: id => lookup(id, false), labelAll: () => Array.from(C.id, (id, i) => [id, SEG[seg[i]]]), matched, total: N };
+window.APP_READY = true;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+segment,customers,customer_share_pct,net_revenue,revenue_share_pct,gross_purchase_value,avg_recency,median_recency,avg_frequency,median_frequency,avg_monetary,median_monetary,cluster
+Champions,1665,28.33,13387365.14,81.87,13916729.46,54.6,25.0,16.04,11.0,8040.46,3833.87,2
+Potential Loyalists,2354,40.05,1974515.98,12.08,2069140.89,92.2,62.0,2.89,3.0,838.79,690.28,1
+Lost,1814,30.86,1020734.55,6.24,1067233.27,474.8,438.0,1.86,1.0,562.7,327.8,3
+Net Returners,45,0.77,-31574.73,-0.19,321700.63,385.2,429.0,1.82,1.0,-701.66,0.0,0

@@ -1,0 +1,30 @@
+StockCode,Description,found_by,reason
+22016,DOTCOMGIFTSHOP GIFT VOUCHER £100.00,pass 2: 5-digit code with service description,gift voucher
+23444,NEXT DAY CARRIAGE,pass 2: 5-digit code with service description,postage / carriage
+23595,ADJUSTMENT,pass 2: 5-digit code with service description,manual entry / adjustment
+ADJUST,ADJUSTMENT BY JOHN ON 26/01/2010 16,pass 1: not a 5-digit code,manual entry / adjustment
+ADJUST2,ADJUSTMENT BY PETER ON JUN 25 2010,pass 1: not a 5-digit code,manual entry / adjustment
+AMAZONFEE,AMAZON FEE,pass 1: not a 5-digit code,fee / commission
+B,ADJUST BAD DEBT,pass 1: not a 5-digit code,manual entry / adjustment
+BANK CHARGES,BANK CHARGES,pass 1: not a 5-digit code,fee / commission
+C2,CARRIAGE,pass 1: not a 5-digit code,postage / carriage
+C3,(no description recorded),pass 1: not a 5-digit code,postage / carriage
+CRUK,CRUK COMMISSION,pass 1: not a 5-digit code,fee / commission
+D,DISCOUNT,pass 1: not a 5-digit code,discount
+DOT,DOTCOM POSTAGE,pass 1: not a 5-digit code,postage / carriage
+GIFT,(no description recorded),pass 1: not a 5-digit code,gift voucher
+GIFT_0001_10,DOTCOMGIFTSHOP GIFT VOUCHER £10.00,pass 1: not a 5-digit code,gift voucher
+GIFT_0001_20,DOTCOMGIFTSHOP GIFT VOUCHER £20.00,pass 1: not a 5-digit code,gift voucher
+GIFT_0001_30,DOTCOMGIFTSHOP GIFT VOUCHER £30.00,pass 1: not a 5-digit code,gift voucher
+GIFT_0001_40,DOTCOMGIFTSHOP GIFT VOUCHER £40.00,pass 1: not a 5-digit code,gift voucher
+GIFT_0001_50,DOTCOMGIFTSHOP GIFT VOUCHER £50.00,pass 1: not a 5-digit code,gift voucher
+GIFT_0001_60,(no description recorded),pass 1: not a 5-digit code,gift voucher
+GIFT_0001_70,DOTCOMGIFTSHOP GIFT VOUCHER £70.00,pass 1: not a 5-digit code,gift voucher
+GIFT_0001_80,DOTCOMGIFTSHOP GIFT VOUCHER £80.00,pass 1: not a 5-digit code,gift voucher
+GIFT_0001_90,(no description recorded),pass 1: not a 5-digit code,gift voucher
+M,MANUAL,pass 1: not a 5-digit code,manual entry / adjustment
+PADS,PADS TO MATCH ALL CUSHIONS,pass 1: not a 5-digit code,manual entry / adjustment
+POST,POSTAGE,pass 1: not a 5-digit code,postage / carriage
+S,SAMPLES,pass 1: not a 5-digit code,samples
+TEST001,THIS IS A TEST PRODUCT.,pass 1: not a 5-digit code,test item
+TEST002,THIS IS A TEST PRODUCT.,pass 1: not a 5-digit code,test item
